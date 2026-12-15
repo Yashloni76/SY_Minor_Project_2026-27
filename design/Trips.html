@@ -1,0 +1,503 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trips — RoadSense</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="729a55da8e96fc9a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-blue': '#0F4C81',
+        'accent-teal': '#14B8A6',
+        'severity-low-fill': '#FACC15',
+        'severity-medium-fill': '#F97316',
+        'severity-high-fill': '#DC2626',
+        'light-primary': '#0F4C81',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D2E4FF',
+        'light-on-primary-container': '#001C37',
+        'light-secondary': '#006B5F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CCFBF1',
+        'light-on-secondary-container': '#003731',
+        'light-tertiary': '#532800',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDE3',
+        'light-on-tertiary-container': '#4E2600',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#7F1D1D',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F8FAFC',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-surface-container-highest': '#94A3B8',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#E2E8F0',
+        'light-inverse-surface': '#1E293B',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#A0C9FF',
+        'light-severity-low': '#735C00',
+        'light-on-severity-low': '#FFFFFF',
+        'light-severity-low-container': '#FEF9C3',
+        'light-on-severity-low-container': '#713F12',
+        'light-severity-medium': '#9D4300',
+        'light-on-severity-medium': '#FFFFFF',
+        'light-severity-medium-container': '#FFEDD5',
+        'light-on-severity-medium-container': '#7C2D12',
+        'light-severity-high': '#DC2626',
+        'light-on-severity-high': '#FFFFFF',
+        'light-severity-high-container': '#FEE2E2',
+        'light-on-severity-high-container': '#7F1D1D',
+        'light-status-new': '#0053DB',
+        'light-on-status-new': '#FFFFFF',
+        'light-status-new-container': '#DBEAFE',
+        'light-on-status-new-container': '#1E3A8A',
+        'light-status-review': '#732EE4',
+        'light-on-status-review': '#FFFFFF',
+        'light-status-review-container': '#F3E8FF',
+        'light-on-status-review-container': '#4C1D95',
+        'light-status-confirmed': '#904D00',
+        'light-on-status-confirmed': '#FFFFFF',
+        'light-status-confirmed-container': '#FEF3C7',
+        'light-on-status-confirmed-container': '#78350F',
+        'light-status-repaired': '#006E2D',
+        'light-on-status-repaired': '#FFFFFF',
+        'light-status-repaired-container': '#DCFCE7',
+        'light-on-status-repaired-container': '#14532D',
+        'light-status-rejected': '#475569',
+        'light-on-status-rejected': '#FFFFFF',
+        'light-status-rejected-container': '#F1F5F9',
+        'light-on-status-rejected-container': '#334155',
+        'dark-primary': '#A0C9FF',
+        'dark-on-primary': '#00325A',
+        'dark-primary-container': '#0F4C81',
+        'dark-on-primary-container': '#D2E4FF',
+        'dark-secondary': '#4FDBC8',
+        'dark-on-secondary': '#003731',
+        'dark-secondary-container': '#005048',
+        'dark-on-secondary-container': '#CCFBF1',
+        'dark-tertiary': '#FFB780',
+        'dark-on-tertiary': '#4E2600',
+        'dark-tertiary-container': '#743B00',
+        'dark-on-tertiary-container': '#FFEDE3',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#7F1D1D',
+        'dark-error-container': '#991B1B',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#0B1120',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#0F172A',
+        'dark-surface-dim': '#0B1120',
+        'dark-surface-bright': '#1E293B',
+        'dark-surface-container-lowest': '#0F172A',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#263349',
+        'dark-surface-container-high': '#334155',
+        'dark-surface-container-highest': '#475569',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+        'dark-inverse-surface': '#F1F5F9',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#0F4C81',
+        'dark-severity-low': '#FACC15',
+        'dark-on-severity-low': '#3C2F00',
+        'dark-severity-low-container': '#574500',
+        'dark-on-severity-low-container': '#FEF9C3',
+        'dark-severity-medium': '#FB923C',
+        'dark-on-severity-medium': '#431407',
+        'dark-severity-medium-container': '#7C2D12',
+        'dark-on-severity-medium-container': '#FFEDD5',
+        'dark-severity-high': '#FCA5A5',
+        'dark-on-severity-high': '#7F1D1D',
+        'dark-severity-high-container': '#991B1B',
+        'dark-on-severity-high-container': '#FEE2E2',
+        'dark-status-new': '#93C5FD',
+        'dark-on-status-new': '#1E3A8A',
+        'dark-status-new-container': '#1E40AF',
+        'dark-on-status-new-container': '#DBEAFE',
+        'dark-status-review': '#D8B4FE',
+        'dark-on-status-review': '#3B0764',
+        'dark-status-review-container': '#581C87',
+        'dark-on-status-review-container': '#F3E8FF',
+        'dark-status-confirmed': '#FCD34D',
+        'dark-on-status-confirmed': '#451A03',
+        'dark-status-confirmed-container': '#78350F',
+        'dark-on-status-confirmed-container': '#FEF3C7',
+        'dark-status-repaired': '#86EFAC',
+        'dark-on-status-repaired': '#052E16',
+        'dark-status-repaired-container': '#14532D',
+        'dark-on-status-repaired-container': '#DCFCE7',
+        'dark-status-rejected': '#CBD5E1',
+        'dark-on-status-rejected': '#1E293B',
+        'dark-status-rejected-container': '#334155',
+        'dark-on-status-rejected-container': '#F1F5F9',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>[hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-background dark:text-dark-on-background font-body antialiased">
+  <div class="min-h-screen flex bg-light-background dark:bg-dark-background">
+    <aside id="sidebar" class="hidden lg:flex lg:w-60 shrink-0 min-h-screen flex-col bg-light-surface-bright dark:bg-dark-surface border-r border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="h-16 px-gutter-md flex items-center justify-between border-b border-light-outline-variant dark:border-dark-outline-variant">
+        <a href="../overview/Overview.html" class="flex items-center gap-2.5">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded bg-light-primary text-light-on-primary"><i data-lucide="radar" class="w-4 h-4" aria-hidden="true"></i></span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">RoadSense</span>
+        </a>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-1.5 py-0.5 rounded bg-light-secondary-container text-light-on-secondary-container">GIS</span>
+      </div>
+      <nav aria-label="Primary navigation" class="flex-1 p-gutter-sm space-y-1">
+        <a href="../overview/Overview.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg"><i data-lucide="layout-dashboard" class="w-4 h-4" aria-hidden="true"></i><span>Overview</span></a>
+        <a href="../live-map/LiveMap.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg"><i data-lucide="map" class="w-4 h-4" aria-hidden="true"></i><span>Live Map</span></a>
+        <a href="../defects/Defects.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg"><i data-lucide="alert-triangle" class="w-4 h-4" aria-hidden="true"></i><span>Defects</span></a>
+        <a href="../review-queue/ReviewQueue.html" class="flex items-center justify-between gap-2 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg"><span class="flex items-center gap-3"><i data-lucide="check-square" class="w-4 h-4" aria-hidden="true"></i><span>Review Queue</span></span><span class="font-mono text-mono-sm px-1.5 py-0.5 rounded-full bg-light-status-review-container text-light-on-status-review-container tabular-nums">86</span></a>
+        <a href="../trips/Trips.html" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded bg-light-primary-container text-light-on-primary-container font-label text-label-lg"><i data-lucide="route" class="w-4 h-4" aria-hidden="true"></i><span>Trips</span></a>
+        <a href="../devices/Devices.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg"><i data-lucide="cpu" class="w-4 h-4" aria-hidden="true"></i><span>Devices</span></a>
+        <a href="../reports/Reports.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg"><i data-lucide="bar-chart-3" class="w-4 h-4" aria-hidden="true"></i><span>Reports</span></a>
+        <a href="../settings/Settings.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg"><i data-lucide="settings" class="w-4 h-4" aria-hidden="true"></i><span>Settings</span></a>
+      </nav>
+    </aside>
+
+    <div class="flex-1 min-w-0 flex flex-col">
+      <header class="h-16 bg-light-surface-bright dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant px-gutter-md lg:px-gutter-lg flex items-center justify-between gap-gutter-md sticky top-0 z-20">
+        <div class="flex items-center gap-3">
+          <button type="button" id="mobile-menu-btn" aria-label="Toggle navigation" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant"><i data-lucide="menu" class="w-4 h-4" aria-hidden="true"></i></button>
+          <h1 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Bus inspection trips</h1>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <span class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-status-repaired-container text-light-on-status-repaired-container font-label text-label-md"><i data-lucide="wifi" class="w-3.5 h-3.5" aria-hidden="true"></i>Online · 12m ago</span>
+          <button id="theme-toggle" type="button" aria-label="Toggle dark mode" class="inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant"><i data-lucide="moon" class="w-4 h-4" aria-hidden="true"></i></button>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAfue9eXz96xoqrPbvb72oWDdwMBsaebbF6oYgJfolM6gu78JKideGL3VT4wnOtyEN287uoCA4oOc-BdChCyXotUXwIRB3zaLoDgtXn3EblJMQKxmmwRv75wgN9qf1UMmxzcwsd_hkajik4FAiDeGBpxxFiti6mFO6oT6A5mR-FhzhZC3DztX_pu4X_H61uh4s7OqRuC3eqxsaRWHrfw7rtwZUf7L_J4sVtoOy7is-lgBMCnhSxigfMML4" alt="Arjun Mehta" class="w-8 h-8 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="b255dcf097dfc1f1===../../images/engineer_avatar.jpg">
+        </div>
+      </header>
+
+      <main class="flex-1 p-gutter-md lg:p-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg max-w-[1600px] w-full mx-auto">
+        <!-- Left List of Bus Trips -->
+        <section aria-label="Bus trips list" class="lg:col-span-4 bg-light-surface-bright dark:bg-dark-surface-bright border border-light-outline-variant dark:border-dark-outline-variant rounded-md shadow-sm overflow-hidden flex flex-col">
+          <header class="p-gutter-md border-b border-light-outline-variant">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md">Recent trips</h2>
+          </header>
+          <div class="divide-y divide-light-outline-variant flex-1">
+            <div role="button" tabindex="0" class="p-gutter-md bg-light-primary-container/25 border-l-4 border-light-primary space-y-1 cursor-pointer">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-md font-semibold text-light-primary">BUS-017 · Route 12A</span>
+                <span class="px-2 py-0.5 rounded-full bg-light-severity-high-container text-light-on-severity-high-container font-mono text-mono-sm tabular-nums">23 defects</span>
+              </div>
+              <p class="text-body-sm text-light-on-surface-variant font-mono tabular-nums">08:15 – 09:42 · 14.6 km</p>
+              <p class="text-body-sm text-light-on-surface-variant">MG Road → Station Road</p>
+            </div>
+            <div role="button" tabindex="0" class="p-gutter-md hover:bg-light-surface-container-low/60 space-y-1 cursor-pointer">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-md font-semibold">BUS-023 · Ring Express</span>
+                <span class="px-2 py-0.5 rounded-full bg-light-severity-medium-container text-light-on-severity-medium-container font-mono text-mono-sm tabular-nums">19 defects</span>
+              </div>
+              <p class="text-body-sm text-light-on-surface-variant font-mono tabular-nums">07:05 – 08:28 · 18.2 km</p>
+              <p class="text-body-sm text-light-on-surface-variant">Ring Road Loop → NH-48</p>
+            </div>
+            <div role="button" tabindex="0" class="p-gutter-md hover:bg-light-surface-container-low/60 space-y-1 cursor-pointer">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-md font-semibold">BUS-017 · Route 12A</span>
+                <span class="px-2 py-0.5 rounded-full bg-light-severity-low-container text-light-on-severity-low-container font-mono text-mono-sm tabular-nums">11 defects</span>
+              </div>
+              <p class="text-body-sm text-light-on-surface-variant font-mono tabular-nums">14 Dec, 16:30 – 17:52 · 14.6 km</p>
+              <p class="text-body-sm text-light-on-surface-variant">Station Road → MG Road</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Right: Trip GPS Route Map + Playback Bar + Summary Strip -->
+        <section class="lg:col-span-8 flex flex-col gap-gutter-md">
+          <!-- Summary Strip -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-md">
+            <div class="bg-light-surface-bright dark:bg-dark-surface-bright border border-light-outline-variant rounded-md p-3 shadow-sm">
+              <span class="text-label-md text-light-on-surface-variant">Distance</span>
+              <p class="font-mono text-title-lg font-semibold tabular-nums">14.6 km</p>
+            </div>
+            <div class="bg-light-surface-bright dark:bg-dark-surface-bright border border-light-outline-variant rounded-md p-3 shadow-sm">
+              <span class="text-label-md text-light-on-surface-variant">Duration</span>
+              <p class="font-mono text-title-lg font-semibold tabular-nums">1h 27m</p>
+            </div>
+            <div class="bg-light-surface-bright dark:bg-dark-surface-bright border border-light-outline-variant rounded-md p-3 shadow-sm">
+              <span class="text-label-md text-light-on-surface-variant">Defects / km</span>
+              <p class="font-mono text-title-lg font-semibold tabular-nums">1.58</p>
+            </div>
+            <div class="bg-light-surface-bright dark:bg-dark-surface-bright border border-light-outline-variant rounded-md p-3 shadow-sm">
+              <span class="text-label-md text-light-on-surface-variant">Severity split</span>
+              <p class="font-mono text-mono-md font-semibold tabular-nums mt-1">6H · 10M · 7L</p>
+            </div>
+          </div>
+
+          <!-- Route Map -->
+          <div class="bg-light-surface-bright dark:bg-dark-surface-bright border border-light-outline-variant dark:border-dark-outline-variant rounded-md shadow-sm overflow-hidden flex-1 flex flex-col">
+            <header class="px-gutter-md py-2.5 border-b border-light-outline-variant dark:border-dark-outline-variant flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-accent-teal" aria-hidden="true"></span>
+                <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface dark:text-dark-on-surface">BUS-017 · Route 12A GPS Trace</span>
+              </div>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">23 detections · 15 Dec 2026</span>
+            </header>
+
+            <div class="relative flex-1 min-h-[400px] bg-light-surface-container-low dark:bg-dark-surface-container">
+              <svg viewBox="0 0 760 420" fill="none" class="w-full h-full min-h-[400px]" role="img" aria-label="Detailed GPS route map for BUS-017 Route 12A showing MG Road, Station Road, transit stops, and severity-coded defect markers">
+                <defs>
+                  <pattern id="trip-grid" width="38" height="38" patternUnits="userSpaceOnUse">
+                    <path d="M 38 0 L 0 0 0 38" stroke="#CBD5E1" stroke-width="0.6" stroke-opacity="0.45"></path>
+                  </pattern>
+                </defs>
+                <rect width="760" height="420" class="fill-light-surface-container-low dark:fill-dark-surface-container"></rect>
+                <rect width="760" height="420" fill="url(#trip-grid)"></rect>
+
+                <!-- Urban Landmarks & Parks -->
+                <rect x="240" y="155" width="135" height="95" rx="8" fill="#DCFCE7" fill-opacity="0.55" stroke="#86EFAC" stroke-width="1"></rect>
+                <text x="307" y="206" text-anchor="middle" fill="#166534" font-family="Inter, sans-serif" font-size="10" font-weight="600">CUBBON PARK</text>
+                <rect x="460" y="210" width="110" height="75" rx="8" fill="#E2E8F0" fill-opacity="0.6"></rect>
+                <text x="515" y="250" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="10" font-weight="500">CIVIC WARD 4</text>
+
+                <!-- Secondary Local Streets -->
+                <path d="M 0 65 L 760 55" stroke="#E2E8F0" stroke-width="8"></path>
+                <path d="M 390 0 L 380 420" stroke="#E2E8F0" stroke-width="8"></path>
+                <path d="M 610 0 L 625 420" stroke="#E2E8F0" stroke-width="9"></path>
+
+                <!-- Major Arterial Corridors -->
+                <path d="M 0 128 L 760 112" stroke="#CBD5E1" stroke-width="18" stroke-linecap="round"></path>
+                <path d="M 0 128 L 760 112" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="10 8" stroke-opacity="0.8"></path>
+
+                <path d="M 0 308 L 760 326" stroke="#CBD5E1" stroke-width="16" stroke-linecap="round"></path>
+                <path d="M 0 308 L 760 326" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="10 8" stroke-opacity="0.8"></path>
+
+                <path d="M 175 0 L 155 420" stroke="#CBD5E1" stroke-width="16" stroke-linecap="round"></path>
+                <path d="M 175 0 L 155 420" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="10 8" stroke-opacity="0.8"></path>
+
+                <!-- Roundabout / Junction -->
+                <circle cx="168" cy="124" r="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="10"></circle>
+                <circle cx="168" cy="124" r="7" fill="#94A3B8"></circle>
+
+                <!-- Road Name Labels -->
+                <rect x="435" y="84" width="76" height="18" rx="4" fill="#FFFFFF" fill-opacity="0.9"></rect>
+                <text x="473" y="96" text-anchor="middle" fill="#334155" font-family="Inter, sans-serif" font-size="10" font-weight="700">MG ROAD</text>
+
+                <rect x="34" y="210" width="96" height="18" rx="4" fill="#FFFFFF" fill-opacity="0.9"></rect>
+                <text x="82" y="222" text-anchor="middle" fill="#334155" font-family="Inter, sans-serif" font-size="10" font-weight="700">STATION ROAD</text>
+
+                <rect x="480" y="336" width="84" height="18" rx="4" fill="#FFFFFF" fill-opacity="0.9"></rect>
+                <text x="522" y="348" text-anchor="middle" fill="#334155" font-family="Inter, sans-serif" font-size="10" font-weight="700">RING ROAD</text>
+
+                <!-- Completed Trip GPS Route (Deep Blue) -->
+                <path d="M 65 310 L 161 312 L 168 124 L 385 119" stroke="#0F4C81" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path>
+                <!-- Remaining Trip GPS Route (Teal Dashed) -->
+                <path d="M 385 119 L 665 114" stroke="#14B8A6" stroke-width="5" stroke-linecap="round" stroke-dasharray="8 6"></path>
+
+                <!-- Direction Chevrons along route -->
+                <polyline points="159,236 164,226 169,236" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></polyline>
+                <polyline points="278,116 288,121 278,126" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></polyline>
+                <polyline points="525,112 535,116 525,120" fill="none" stroke="#0F4C81" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></polyline>
+
+                <!-- Start Stop (A) -->
+                <g transform="translate(65, 310)">
+                  <circle r="11" fill="#0F4C81" stroke="#FFFFFF" stroke-width="2.5"></circle>
+                  <text x="0" y="4" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="10" font-weight="700">A</text>
+                  <rect x="-32" y="16" width="88" height="20" rx="4" fill="#0F172A" fill-opacity="0.85"></rect>
+                  <text x="12" y="29" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="9.5" font-weight="600">Station Depot</text>
+                </g>
+
+                <!-- End Stop (B) -->
+                <g transform="translate(665, 114)">
+                  <circle r="11" fill="#0F4C81" stroke="#FFFFFF" stroke-width="2.5"></circle>
+                  <text x="0" y="4" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="10" font-weight="700">B</text>
+                  <rect x="-44" y="-34" width="88" height="20" rx="4" fill="#0F172A" fill-opacity="0.85"></rect>
+                  <text x="0" y="-21" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="9.5" font-weight="600">MG Terminal</text>
+                </g>
+
+                <!-- Defect Markers along route with halos -->
+                <g transform="translate(163, 255)">
+                  <circle r="11" fill="#FACC15" fill-opacity="0.3"></circle>
+                  <circle r="6" fill="#FACC15" stroke="#FFFFFF" stroke-width="2"></circle>
+                </g>
+                <g transform="translate(166, 185)">
+                  <circle r="12" fill="#F97316" fill-opacity="0.3"></circle>
+                  <circle r="7" fill="#F97316" stroke="#FFFFFF" stroke-width="2"></circle>
+                </g>
+                <g transform="translate(232, 122)">
+                  <circle r="14" fill="#DC2626" fill-opacity="0.28"></circle>
+                  <circle r="8" fill="#DC2626" stroke="#FFFFFF" stroke-width="2"></circle>
+                </g>
+                <g transform="translate(310, 121)">
+                  <circle r="12" fill="#F97316" fill-opacity="0.28"></circle>
+                  <circle r="7" fill="#F97316" stroke="#FFFFFF" stroke-width="2"></circle>
+                </g>
+                <g transform="translate(475, 117)">
+                  <circle r="13" fill="#DC2626" fill-opacity="0.25"></circle>
+                  <circle r="7.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="2"></circle>
+                </g>
+                <g transform="translate(565, 115)">
+                  <circle r="11" fill="#FACC15" fill-opacity="0.3"></circle>
+                  <circle r="6" fill="#FACC15" stroke="#FFFFFF" stroke-width="2"></circle>
+                </g>
+
+                <!-- Active Playback Cursor & Bus Position (09:02) -->
+                <g transform="translate(385, 119)">
+                  <circle r="20" fill="#14B8A6" fill-opacity="0.22"></circle>
+                  <circle r="12" fill="#DC2626" stroke="#FFFFFF" stroke-width="2.5"></circle>
+                  <rect x="-42" y="-38" width="84" height="22" rx="11" fill="#0F4C81" stroke="#FFFFFF" stroke-width="2"></rect>
+                  <text x="0" y="-23" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">BUS-017</text>
+                </g>
+              </svg>
+
+              <!-- Floating Active Defect Callout Card (Top-Right) -->
+              <div class="hidden sm:flex items-center gap-3 p-2.5 rounded-md bg-light-surface-bright/95 dark:bg-dark-surface-bright/95 border border-light-outline-variant dark:border-dark-outline-variant shadow-md absolute top-3 right-3 max-w-xs">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-m-UJpf5REKcU8vqG2ykW8xoaIVaw-OdWHY8RN_Dt2bBHfh0Dt1D5k_o2ppCSJbiApNXvruDTte9_3yKsiOkREnyh0z8C_SgVwUGo0uwejOweOTxPs0wozk7zrNr6dPCIHO9vxYElhB8_8Nt0MVapuKHD0QKrbhya2WVWyVNtWxOMWErq6BTRpj8H_QtyUWIOmUO4cIx-lrJBTDczGjFG7C-BUqewasGXQ-fjSPi8_WdOfUGPCH2MFyaZHh0ggOqT" alt="Pothole D-10482 at km 8.4" class="w-16 h-12 rounded object-cover shrink-0 border border-light-outline-variant" data-stitch-original-src="7949f219375cfe39===../../images/defect_pothole_mg_road.jpg">
+                <div class="min-w-0">
+                  <div class="flex items-center gap-1.5">
+                    <span class="font-mono text-mono-sm font-semibold text-light-primary">D-10482</span>
+                    <span class="px-1.5 py-0.5 rounded-full bg-light-severity-high-container text-light-on-severity-high-container font-label text-label-sm">High</span>
+                  </div>
+                  <p class="font-body text-body-sm text-light-on-surface dark:text-dark-on-surface">Pothole · MG Road</p>
+                  <p class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">km 8.4 · Conf 0.95</p>
+                </div>
+              </div>
+
+              <!-- Floating Map Legend & Scale (Bottom) -->
+              <div class="absolute bottom-3 left-3 right-3 flex flex-wrap items-center justify-between gap-2 pointer-events-none">
+                <div class="flex flex-wrap items-center gap-3 px-3 py-1.5 rounded bg-light-surface-bright/95 dark:bg-dark-surface-bright/95 border border-light-outline-variant dark:border-dark-outline-variant shadow-sm text-label-md">
+                  <span class="inline-flex items-center gap-1.5"><span class="w-3 h-1 rounded bg-brand-blue"></span>Driven</span>
+                  <span class="inline-flex items-center gap-1.5"><span class="w-3 h-1 rounded bg-accent-teal"></span>Ahead</span>
+                  <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-severity-high-fill"></span>High</span>
+                  <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-severity-medium-fill"></span>Med</span>
+                  <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-severity-low-fill"></span>Low</span>
+                </div>
+                <div class="px-2.5 py-1 rounded bg-light-surface-bright/95 dark:bg-dark-surface-bright/95 border border-light-outline-variant dark:border-dark-outline-variant shadow-sm font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+                  Scale: 500 m
+                </div>
+              </div>
+            </div>
+
+            <!-- Playback Bar with Annotated Defect Ticks -->
+            <div class="p-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-bright dark:bg-dark-surface-bright space-y-2">
+              <div class="flex flex-wrap items-center gap-3">
+                <button type="button" aria-label="Play or pause trip playback" class="w-9 h-9 rounded bg-light-primary text-light-on-primary inline-flex items-center justify-center shrink-0 hover:opacity-95"><i data-lucide="play" class="w-4 h-4" aria-hidden="true"></i></button>
+                <div class="flex-1 min-w-[180px] space-y-1">
+                  <div class="relative flex items-center">
+                    <input type="range" min="0" max="100" value="54" aria-label="Trip timeline scrubber" class="w-full accent-brand-blue">
+                  </div>
+                  <!-- Defect Detection Ticks -->
+                  <div class="relative h-2.5 w-full" aria-label="Defect detection timestamps along trip">
+                    <span title="08:28 · Low severity" class="absolute left-[14%] w-1.5 h-2.5 bg-severity-low-fill rounded-full"></span>
+                    <span title="08:36 · Medium severity" class="absolute left-[26%] w-1.5 h-2.5 bg-severity-medium-fill rounded-full"></span>
+                    <span title="08:44 · High severity" class="absolute left-[38%] w-1.5 h-2.5 bg-severity-high-fill rounded-full"></span>
+                    <span title="08:53 · Medium severity" class="absolute left-[46%] w-1.5 h-2.5 bg-severity-medium-fill rounded-full"></span>
+                    <span title="09:02 · High severity (D-10482)" class="absolute left-[54%] w-2 h-2.5 bg-severity-high-fill rounded-full ring-2 ring-accent-teal"></span>
+                    <span title="09:16 · High severity" class="absolute left-[71%] w-1.5 h-2.5 bg-severity-high-fill rounded-full"></span>
+                    <span title="09:28 · Low severity" class="absolute left-[84%] w-1.5 h-2.5 bg-severity-low-fill rounded-full"></span>
+                  </div>
+                </div>
+                <select aria-label="Playback speed" class="px-2 py-1 rounded border border-light-outline-variant font-mono text-mono-sm bg-light-surface-container-low dark:bg-dark-surface-container-low">
+                  <option>1x</option>
+                  <option selected>2x</option>
+                  <option>4x</option>
+                </select>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">09:02 / 09:42</span>
+              </div>
+              <div class="flex items-center justify-between text-label-md text-light-on-surface-variant">
+                <span>Ticks mark defect detections along the 14.6 km route</span>
+                <span class="font-mono text-mono-sm tabular-nums">At km 8.4 · 32 km/h</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+      document.getElementById('theme-toggle')?.addEventListener('click', () => {
+        document.documentElement.classList.toggle('dark');
+        try { localStorage.setItem('roadsense-theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light'); } catch (e) {}
+      });
+      document.getElementById('mobile-menu-btn')?.addEventListener('click', () => {
+        const sb = document.getElementById('sidebar');
+        sb.classList.toggle('hidden'); sb.classList.toggle('fixed'); sb.classList.toggle('inset-y-0'); sb.classList.toggle('left-0'); sb.classList.toggle('z-40'); sb.classList.toggle('w-60');
+      });
+    });
+  </script>
+
+
+</body></html>

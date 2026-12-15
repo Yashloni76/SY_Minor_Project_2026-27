@@ -1,0 +1,1 @@
+make the frontend of this fully responsive build without any mistakes You can hotlink images from the html

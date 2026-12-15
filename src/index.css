@@ -1,0 +1,257 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-brand-blue: #0F4C81;
+  --color-accent-teal: #14B8A6;
+  --color-severity-low-fill: #FACC15;
+  --color-severity-medium-fill: #F97316;
+  --color-severity-high-fill: #DC2626;
+
+  --color-light-primary: #0F4C81;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #D2E4FF;
+  --color-light-on-primary-container: #001C37;
+  --color-light-secondary: #006B5F;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #CCFBF1;
+  --color-light-on-secondary-container: #003731;
+  --color-light-tertiary: #532800;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #FFEDE3;
+  --color-light-on-tertiary-container: #4E2600;
+  --color-light-error: #DC2626;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FEE2E2;
+  --color-light-on-error-container: #7F1D1D;
+  --color-light-background: #F8FAFC;
+  --color-light-on-background: #0F172A;
+  --color-light-surface: #F8FAFC;
+  --color-light-surface-dim: #E2E8F0;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F1F5F9;
+  --color-light-surface-container: #E2E8F0;
+  --color-light-surface-container-high: #CBD5E1;
+  --color-light-surface-container-highest: #94A3B8;
+  --color-light-on-surface: #0F172A;
+  --color-light-surface-variant: #E2E8F0;
+  --color-light-on-surface-variant: #475569;
+  --color-light-outline: #64748B;
+  --color-light-outline-variant: #E2E8F0;
+  --color-light-inverse-surface: #1E293B;
+  --color-light-inverse-on-surface: #F8FAFC;
+  --color-light-inverse-primary: #A0C9FF;
+
+  --color-light-severity-low: #735C00;
+  --color-light-on-severity-low: #FFFFFF;
+  --color-light-severity-low-container: #FEF9C3;
+  --color-light-on-severity-low-container: #713F12;
+  --color-light-severity-medium: #9D4300;
+  --color-light-on-severity-medium: #FFFFFF;
+  --color-light-severity-medium-container: #FFEDD5;
+  --color-light-on-severity-medium-container: #7C2D12;
+  --color-light-severity-high: #DC2626;
+  --color-light-on-severity-high: #FFFFFF;
+  --color-light-severity-high-container: #FEE2E2;
+  --color-light-on-severity-high-container: #7F1D1D;
+
+  --color-light-status-new: #0053DB;
+  --color-light-on-status-new: #FFFFFF;
+  --color-light-status-new-container: #DBEAFE;
+  --color-light-on-status-new-container: #1E3A8A;
+  --color-light-status-review: #732EE4;
+  --color-light-on-status-review: #FFFFFF;
+  --color-light-status-review-container: #F3E8FF;
+  --color-light-on-status-review-container: #4C1D95;
+  --color-light-status-confirmed: #904D00;
+  --color-light-on-status-confirmed: #FFFFFF;
+  --color-light-status-confirmed-container: #FEF3C7;
+  --color-light-on-status-confirmed-container: #78350F;
+  --color-light-status-repaired: #006E2D;
+  --color-light-on-status-repaired: #FFFFFF;
+  --color-light-status-repaired-container: #DCFCE7;
+  --color-light-on-status-repaired-container: #14532D;
+  --color-light-status-rejected: #475569;
+  --color-light-on-status-rejected: #FFFFFF;
+  --color-light-status-rejected-container: #F1F5F9;
+  --color-light-on-status-rejected-container: #334155;
+
+  --color-dark-primary: #A0C9FF;
+  --color-dark-on-primary: #00325A;
+  --color-dark-primary-container: #0F4C81;
+  --color-dark-on-primary-container: #D2E4FF;
+  --color-dark-secondary: #4FDBC8;
+  --color-dark-on-secondary: #003731;
+  --color-dark-secondary-container: #005048;
+  --color-dark-on-secondary-container: #CCFBF1;
+  --color-dark-tertiary: #FFB780;
+  --color-dark-on-tertiary: #4E2600;
+  --color-dark-tertiary-container: #743B00;
+  --color-dark-on-tertiary-container: #FFEDE3;
+  --color-dark-error: #FCA5A5;
+  --color-dark-on-error: #7F1D1D;
+  --color-dark-error-container: #991B1B;
+  --color-dark-on-error-container: #FEE2E2;
+  --color-dark-background: #0B1120;
+  --color-dark-on-background: #F1F5F9;
+  --color-dark-surface: #0F172A;
+  --color-dark-surface-dim: #0B1120;
+  --color-dark-surface-bright: #1E293B;
+  --color-dark-surface-container-lowest: #0F172A;
+  --color-dark-surface-container-low: #1E293B;
+  --color-dark-surface-container: #263349;
+  --color-dark-surface-container-high: #334155;
+  --color-dark-surface-container-highest: #475569;
+  --color-dark-on-surface: #F1F5F9;
+  --color-dark-surface-variant: #334155;
+  --color-dark-on-surface-variant: #CBD5E1;
+  --color-dark-outline: #94A3B8;
+  --color-dark-outline-variant: #334155;
+  --color-dark-inverse-surface: #F1F5F9;
+  --color-dark-inverse-on-surface: #0F172A;
+  --color-dark-inverse-primary: #0F4C81;
+
+  --color-dark-severity-low: #FACC15;
+  --color-dark-on-severity-low: #3C2F00;
+  --color-dark-severity-low-container: #574500;
+  --color-dark-on-severity-low-container: #FEF9C3;
+  --color-dark-severity-medium: #FB923C;
+  --color-dark-on-severity-medium: #431407;
+  --color-dark-severity-medium-container: #7C2D12;
+  --color-dark-on-severity-medium-container: #FFEDD5;
+  --color-dark-severity-high: #FCA5A5;
+  --color-dark-on-severity-high: #7F1D1D;
+  --color-dark-severity-high-container: #991B1B;
+  --color-dark-on-severity-high-container: #FEE2E2;
+
+  --color-dark-status-new: #93C5FD;
+  --color-dark-on-status-new: #1E3A8A;
+  --color-dark-status-new-container: #1E40AF;
+  --color-dark-on-status-new-container: #DBEAFE;
+  --color-dark-status-review: #D8B4FE;
+  --color-dark-on-status-review: #3B0764;
+  --color-dark-status-review-container: #581C87;
+  --color-dark-on-status-review-container: #F3E8FF;
+  --color-dark-status-confirmed: #FCD34D;
+  --color-dark-on-status-confirmed: #451A03;
+  --color-dark-status-confirmed-container: #78350F;
+  --color-dark-on-status-confirmed-container: #FEF3C7;
+  --color-dark-status-repaired: #86EFAC;
+  --color-dark-on-status-repaired: #052E16;
+  --color-dark-status-repaired-container: #14532D;
+  --color-dark-on-status-repaired-container: #DCFCE7;
+  --color-dark-status-rejected: #CBD5E1;
+  --color-dark-on-status-rejected: #1E293B;
+  --color-dark-status-rejected-container: #334155;
+  --color-dark-on-status-rejected-container: #F1F5F9;
+
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-title: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-label: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-body);
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--color-light-primary);
+    outline-offset: 2px;
+  }
+
+  .dark button:focus-visible,
+  .dark a:focus-visible,
+  .dark input:focus-visible,
+  .dark select:focus-visible,
+  .dark textarea:focus-visible {
+    outline-color: var(--color-dark-primary);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Leaflet map container and custom marker overrides */
+.leaflet-container {
+  font-family: var(--font-body);
+  z-index: 1;
+}
+
+.roadsense-div-icon {
+  background: transparent;
+  border: none;
+}
+
+@keyframes roadsense-pulse {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(20, 184, 166, 0.7);
+  }
+  70% {
+    transform: scale(1.08);
+    box-shadow: 0 0 0 12px rgba(20, 184, 166, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(20, 184, 166, 0);
+  }
+}
+
+.roadsense-marker-pulse {
+  animation: roadsense-pulse 1.5s ease-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  aside#sidebar,
+  header[data-app-topbar="true"],
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+
+  main {
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .print-break-before {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  .print-avoid-break {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

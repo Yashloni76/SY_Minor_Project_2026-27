@@ -1,0 +1,610 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Overview — RoadSense</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="729a55da8e96fc9a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-blue': '#0F4C81',
+        'accent-teal': '#14B8A6',
+        'severity-low-fill': '#FACC15',
+        'severity-medium-fill': '#F97316',
+        'severity-high-fill': '#DC2626',
+        'light-primary': '#0F4C81',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D2E4FF',
+        'light-on-primary-container': '#001C37',
+        'light-secondary': '#006B5F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CCFBF1',
+        'light-on-secondary-container': '#003731',
+        'light-tertiary': '#532800',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDE3',
+        'light-on-tertiary-container': '#4E2600',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#7F1D1D',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F8FAFC',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-surface-container-highest': '#94A3B8',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#E2E8F0',
+        'light-inverse-surface': '#1E293B',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#A0C9FF',
+        'light-severity-low': '#735C00',
+        'light-on-severity-low': '#FFFFFF',
+        'light-severity-low-container': '#FEF9C3',
+        'light-on-severity-low-container': '#713F12',
+        'light-severity-medium': '#9D4300',
+        'light-on-severity-medium': '#FFFFFF',
+        'light-severity-medium-container': '#FFEDD5',
+        'light-on-severity-medium-container': '#7C2D12',
+        'light-severity-high': '#DC2626',
+        'light-on-severity-high': '#FFFFFF',
+        'light-severity-high-container': '#FEE2E2',
+        'light-on-severity-high-container': '#7F1D1D',
+        'light-status-new': '#0053DB',
+        'light-on-status-new': '#FFFFFF',
+        'light-status-new-container': '#DBEAFE',
+        'light-on-status-new-container': '#1E3A8A',
+        'light-status-review': '#732EE4',
+        'light-on-status-review': '#FFFFFF',
+        'light-status-review-container': '#F3E8FF',
+        'light-on-status-review-container': '#4C1D95',
+        'light-status-confirmed': '#904D00',
+        'light-on-status-confirmed': '#FFFFFF',
+        'light-status-confirmed-container': '#FEF3C7',
+        'light-on-status-confirmed-container': '#78350F',
+        'light-status-repaired': '#006E2D',
+        'light-on-status-repaired': '#FFFFFF',
+        'light-status-repaired-container': '#DCFCE7',
+        'light-on-status-repaired-container': '#14532D',
+        'light-status-rejected': '#475569',
+        'light-on-status-rejected': '#FFFFFF',
+        'light-status-rejected-container': '#F1F5F9',
+        'light-on-status-rejected-container': '#334155',
+        'dark-primary': '#A0C9FF',
+        'dark-on-primary': '#00325A',
+        'dark-primary-container': '#0F4C81',
+        'dark-on-primary-container': '#D2E4FF',
+        'dark-secondary': '#4FDBC8',
+        'dark-on-secondary': '#003731',
+        'dark-secondary-container': '#005048',
+        'dark-on-secondary-container': '#CCFBF1',
+        'dark-tertiary': '#FFB780',
+        'dark-on-tertiary': '#4E2600',
+        'dark-tertiary-container': '#743B00',
+        'dark-on-tertiary-container': '#FFEDE3',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#7F1D1D',
+        'dark-error-container': '#991B1B',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#0B1120',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#0F172A',
+        'dark-surface-dim': '#0B1120',
+        'dark-surface-bright': '#1E293B',
+        'dark-surface-container-lowest': '#0F172A',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#263349',
+        'dark-surface-container-high': '#334155',
+        'dark-surface-container-highest': '#475569',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+        'dark-inverse-surface': '#F1F5F9',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#0F4C81',
+        'dark-severity-low': '#FACC15',
+        'dark-on-severity-low': '#3C2F00',
+        'dark-severity-low-container': '#574500',
+        'dark-on-severity-low-container': '#FEF9C3',
+        'dark-severity-medium': '#FB923C',
+        'dark-on-severity-medium': '#431407',
+        'dark-severity-medium-container': '#7C2D12',
+        'dark-on-severity-medium-container': '#FFEDD5',
+        'dark-severity-high': '#FCA5A5',
+        'dark-on-severity-high': '#7F1D1D',
+        'dark-severity-high-container': '#991B1B',
+        'dark-on-severity-high-container': '#FEE2E2',
+        'dark-status-new': '#93C5FD',
+        'dark-on-status-new': '#1E3A8A',
+        'dark-status-new-container': '#1E40AF',
+        'dark-on-status-new-container': '#DBEAFE',
+        'dark-status-review': '#D8B4FE',
+        'dark-on-status-review': '#3B0764',
+        'dark-status-review-container': '#581C87',
+        'dark-on-status-review-container': '#F3E8FF',
+        'dark-status-confirmed': '#FCD34D',
+        'dark-on-status-confirmed': '#451A03',
+        'dark-status-confirmed-container': '#78350F',
+        'dark-on-status-confirmed-container': '#FEF3C7',
+        'dark-status-repaired': '#86EFAC',
+        'dark-on-status-repaired': '#052E16',
+        'dark-status-repaired-container': '#14532D',
+        'dark-on-status-repaired-container': '#DCFCE7',
+        'dark-status-rejected': '#CBD5E1',
+        'dark-on-status-rejected': '#1E293B',
+        'dark-status-rejected-container': '#334155',
+        'dark-on-status-rejected-container': '#F1F5F9',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>[hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-background dark:text-dark-on-background font-body antialiased">
+  <div class="min-h-screen flex bg-light-background dark:bg-dark-background">
+    <!-- Left Sidebar -->
+    <aside id="sidebar" class="hidden lg:flex lg:w-60 shrink-0 min-h-screen flex-col bg-light-surface-bright dark:bg-dark-surface border-r border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="h-16 px-gutter-md flex items-center justify-between border-b border-light-outline-variant dark:border-dark-outline-variant">
+        <a href="../overview/Overview.html" class="flex items-center gap-2.5">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded bg-light-primary text-light-on-primary">
+            <i data-lucide="radar" class="w-4 h-4" aria-hidden="true"></i>
+          </span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">RoadSense</span>
+        </a>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-1.5 py-0.5 rounded bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container">GIS</span>
+      </div>
+      <nav aria-label="Primary navigation" class="flex-1 p-gutter-sm space-y-1">
+        <a href="../overview/Overview.html" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label text-label-lg">
+          <i data-lucide="layout-dashboard" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">Overview</span>
+        </a>
+        <a href="../live-map/LiveMap.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low font-label text-label-lg">
+          <i data-lucide="map" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">Live Map</span>
+        </a>
+        <a href="../defects/Defects.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low font-label text-label-lg">
+          <i data-lucide="alert-triangle" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">Defects</span>
+        </a>
+        <a href="../review-queue/ReviewQueue.html" class="flex items-center justify-between gap-2 px-3 py-2.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low font-label text-label-lg">
+          <span class="flex items-center gap-3">
+            <i data-lucide="check-square" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg">Review Queue</span>
+          </span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-1.5 py-0.5 rounded-full bg-light-status-review-container dark:bg-dark-status-review-container text-light-on-status-review-container dark:text-dark-on-status-review-container tabular-nums">86</span>
+        </a>
+        <a href="../trips/Trips.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low font-label text-label-lg">
+          <i data-lucide="route" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">Trips</span>
+        </a>
+        <a href="../devices/Devices.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low font-label text-label-lg">
+          <i data-lucide="cpu" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">Devices</span>
+        </a>
+        <a href="../reports/Reports.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low font-label text-label-lg">
+          <i data-lucide="bar-chart-3" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">Reports</span>
+        </a>
+        <a href="../settings/Settings.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low font-label text-label-lg">
+          <i data-lucide="settings" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">Settings</span>
+        </a>
+      </nav>
+      <div class="p-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant">
+        <div class="rounded bg-light-surface-container-low dark:bg-dark-surface-container-low p-3 space-y-1">
+          <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface">[CITY] Municipal Corp</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Ward Zones 1–8 Active</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="flex-1 min-w-0 flex flex-col">
+      <!-- Top Bar -->
+      <header class="h-16 bg-light-surface-bright dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant px-gutter-md lg:px-gutter-lg flex items-center justify-between gap-gutter-md sticky top-0 z-20">
+        <div class="flex items-center gap-gutter-sm flex-1 min-w-0">
+          <button type="button" id="mobile-menu-btn" aria-label="Toggle navigation" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface">
+            <i data-lucide="menu" class="w-4 h-4" aria-hidden="true"></i>
+          </button>
+          <div class="relative flex-1 max-w-md">
+            <span class="absolute inset-y-0 left-3 flex items-center text-light-outline dark:text-dark-outline pointer-events-none">
+              <i data-lucide="search" class="w-4 h-4" aria-hidden="true"></i>
+            </span>
+            <input type="search" placeholder="Search road name or defect ID (e.g. MG Road, D-10482)" class="w-full pl-9 pr-3 py-1.5 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface font-body text-body-sm focus:border-light-primary focus:ring-light-primary">
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <button type="button" class="hidden md:inline-flex items-center gap-2 px-3 py-1.5 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-bright dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface font-label text-label-md">
+            <i data-lucide="calendar" class="w-3.5 h-3.5 text-light-outline dark:text-dark-outline" aria-hidden="true"></i>
+            <span data-design-text-token="label-md" class="tabular-nums">01 Dec – 15 Dec 2026</span>
+          </button>
+
+          <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-status-repaired-container dark:bg-dark-status-repaired-container text-light-on-status-repaired-container dark:text-dark-on-status-repaired-container font-label text-label-md">
+            <i data-lucide="wifi" class="w-3.5 h-3.5" aria-hidden="true"></i>
+            <span data-design-text-token="label-md">Online · 12m ago</span>
+          </span>
+
+          <button id="theme-toggle" type="button" aria-label="Toggle dark mode" class="inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low">
+            <i data-lucide="moon" class="w-4 h-4" aria-hidden="true"></i>
+          </button>
+
+          <button type="button" aria-label="Notifications" class="relative inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low">
+            <i data-lucide="bell" class="w-4 h-4" aria-hidden="true"></i>
+            <span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-severity-high-fill" aria-hidden="true"></span>
+          </button>
+
+          <div class="flex items-center gap-2 pl-1">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAfue9eXz96xoqrPbvb72oWDdwMBsaebbF6oYgJfolM6gu78JKideGL3VT4wnOtyEN287uoCA4oOc-BdChCyXotUXwIRB3zaLoDgtXn3EblJMQKxmmwRv75wgN9qf1UMmxzcwsd_hkajik4FAiDeGBpxxFiti6mFO6oT6A5mR-FhzhZC3DztX_pu4X_H61uh4s7OqRuC3eqxsaRWHrfw7rtwZUf7L_J4sVtoOy7is-lgBMCnhSxigfMML4" alt="Arjun Mehta" class="w-8 h-8 rounded-full object-cover border border-light-outline-variant dark:border-dark-outline-variant" data-stitch-original-src="b255dcf097dfc1f1===../../images/engineer_avatar.jpg">
+            <span data-design-text-token="label-md" class="hidden xl:inline font-label text-label-md text-light-on-surface dark:text-dark-on-surface">Arjun Mehta</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="flex-1 p-gutter-md lg:p-gutter-lg space-y-gutter-lg max-w-[1600px] w-full mx-auto">
+        <!-- Slim Sync Banner -->
+        <div role="status" class="flex flex-wrap items-center justify-between gap-gutter-sm px-gutter-md py-2.5 rounded-md bg-light-primary-container/60 dark:bg-dark-primary-container/60 border border-light-primary/20 dark:border-dark-primary/20 text-light-on-primary-container dark:text-dark-on-primary-container">
+          <div class="flex items-center gap-2.5">
+            <i data-lucide="refresh-cw" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm">
+              Last sync 12 min ago. <span class="font-mono font-semibold">BUS-017</span> has <span class="font-semibold tabular-nums">38</span> events waiting to upload.
+            </p>
+          </div>
+          <a href="../devices/Devices.html" data-design-text-token="label-md" class="font-label text-label-md underline hover:no-underline">Check sync status</a>
+        </div>
+
+        <!-- Page Title -->
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+          <div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface">Network overview</h1>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Citywide road surface detections from transit fleet cameras</p>
+          </div>
+        </div>
+
+        <!-- Top Row: 5 Summary KPI Cards -->
+        <section aria-label="Summary metrics" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-md items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-bright dark:bg-dark-surface-bright border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col justify-between gap-3 h-full">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Total defects</span>
+              <span class="w-8 h-8 rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container inline-flex items-center justify-center"><i data-lucide="layers" class="w-4 h-4" aria-hidden="true"></i></span>
+            </div>
+            <div class="flex items-baseline justify-between gap-2">
+              <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">1,284</span>
+              <span data-design-text-token="label-md" class="inline-flex items-center gap-0.5 font-label text-label-md text-light-status-repaired dark:text-dark-status-repaired tabular-nums"><i data-lucide="arrow-down-right" class="w-3.5 h-3.5" aria-hidden="true"></i>4.2%</span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-bright dark:bg-dark-surface-bright border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col justify-between gap-3 h-full">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">High severity</span>
+              <span class="w-8 h-8 rounded bg-light-severity-high-container dark:bg-dark-severity-high-container text-light-on-severity-high-container dark:text-dark-on-severity-high-container inline-flex items-center justify-center"><i data-lucide="alert-octagon" class="w-4 h-4" aria-hidden="true"></i></span>
+            </div>
+            <div class="flex items-baseline justify-between gap-2">
+              <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">214</span>
+              <span data-design-text-token="label-md" class="inline-flex items-center gap-0.5 font-label text-label-md text-light-severity-high dark:text-dark-severity-high tabular-nums"><i data-lucide="arrow-up-right" class="w-3.5 h-3.5" aria-hidden="true"></i>6.8%</span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-bright dark:bg-dark-surface-bright border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col justify-between gap-3 h-full">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Detected today</span>
+              <span class="w-8 h-8 rounded bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container inline-flex items-center justify-center"><i data-lucide="camera" class="w-4 h-4" aria-hidden="true"></i></span>
+            </div>
+            <div class="flex items-baseline justify-between gap-2">
+              <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">47</span>
+              <span data-design-text-token="label-md" class="inline-flex items-center gap-0.5 font-label text-label-md text-light-secondary dark:text-dark-secondary tabular-nums"><i data-lucide="arrow-up-right" class="w-3.5 h-3.5" aria-hidden="true"></i>12%</span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-bright dark:bg-dark-surface-bright border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col justify-between gap-3 h-full">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Awaiting review</span>
+              <span class="w-8 h-8 rounded bg-light-status-review-container dark:bg-dark-status-review-container text-light-on-status-review-container dark:text-dark-on-status-review-container inline-flex items-center justify-center"><i data-lucide="clock" class="w-4 h-4" aria-hidden="true"></i></span>
+            </div>
+            <div class="flex items-baseline justify-between gap-2">
+              <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">86</span>
+              <span data-design-text-token="label-md" class="inline-flex items-center gap-0.5 font-label text-label-md text-light-status-repaired dark:text-dark-status-repaired tabular-nums"><i data-lucide="arrow-down-right" class="w-3.5 h-3.5" aria-hidden="true"></i>18%</span>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-bright dark:bg-dark-surface-bright border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col justify-between gap-3 h-full">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Last sync time</span>
+              <span class="w-8 h-8 rounded bg-light-status-repaired-container dark:bg-dark-status-repaired-container text-light-on-status-repaired-container dark:text-dark-on-status-repaired-container inline-flex items-center justify-center"><i data-lucide="wifi" class="w-4 h-4" aria-hidden="true"></i></span>
+            </div>
+            <div class="flex items-baseline justify-between gap-2">
+              <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">12m ago</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">08:48</span>
+            </div>
+          </article>
+        </section>
+
+        <!-- Middle Row: Map Preview (60%) + Recent Detections (40%) -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+          <!-- Map Preview (7/12 ~ 58-60%) -->
+          <article class="lg:col-span-7 bg-light-surface-bright dark:bg-dark-surface-bright border border-light-outline-variant dark:border-dark-outline-variant rounded-md shadow-sm overflow-hidden flex flex-col">
+            <header class="px-gutter-md py-3 border-b border-light-outline-variant dark:border-dark-outline-variant flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Citywide defect map</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">MG Road, Ring Road, Station Road &amp; NH-48 corridors</p>
+              </div>
+              <a href="../live-map/LiveMap.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="shrink-0 inline-flex items-center gap-2 px-3 py-2 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md hover:opacity-95">
+                <i data-lucide="maximize-2" class="w-3.5 h-3.5" aria-hidden="true"></i>
+                <span data-design-text-token="label-md">Open full map</span>
+              </a>
+            </header>
+            <div class="relative flex-1 min-h-[320px] bg-light-surface-container-low dark:bg-dark-surface-container-low">
+              <svg class="w-full h-full min-h-[320px]" viewBox="0 0 700 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="City GIS map preview with coloured severity markers">
+                <rect width="700" height="360" class="fill-light-surface-container-low dark:fill-dark-surface-container"></rect>
+                <!-- City Blocks & Roads -->
+                <path d="M 0 110 L 700 95" stroke="#CBD5E1" stroke-width="14"></path>
+                <path d="M 0 245 L 700 265" stroke="#CBD5E1" stroke-width="12"></path>
+                <path d="M 190 0 L 165 360" stroke="#CBD5E1" stroke-width="12"></path>
+                <path d="M 480 0 L 510 360" stroke="#CBD5E1" stroke-width="14"></path>
+                <circle cx="345" cy="180" r="125" stroke="#CBD5E1" stroke-width="10" fill="none"></circle>
+                <!-- Bus Route -->
+                <path d="M 45 250 L 175 246 L 190 105 L 495 100 L 508 255 L 660 263" stroke="#14B8A6" stroke-width="3.5" stroke-dasharray="8 5"></path>
+                <!-- Road Labels -->
+                <text x="235" y="92" fill="#475569" font-family="Inter, sans-serif" font-size="11" font-weight="600">MG ROAD</text>
+                <text x="305" y="318" fill="#475569" font-family="Inter, sans-serif" font-size="11" font-weight="600">RING ROAD</text>
+                <text x="520" y="210" fill="#475569" font-family="Inter, sans-serif" font-size="11" font-weight="600">NH-48 SERVICE RD</text>
+                <text x="80" y="190" fill="#475569" font-family="Inter, sans-serif" font-size="11" font-weight="600">STATION RD</text>
+                <!-- Severity Markers -->
+                <circle cx="240" cy="104" r="8" fill="#DC2626" stroke="#FFFFFF" stroke-width="2"></circle>
+                <circle cx="340" cy="102" r="8" fill="#DC2626" stroke="#FFFFFF" stroke-width="2"></circle>
+                <circle cx="495" cy="185" r="8" fill="#DC2626" stroke="#FFFFFF" stroke-width="2"></circle>
+                <circle cx="176" cy="175" r="7" fill="#F97316" stroke="#FFFFFF" stroke-width="2"></circle>
+                <circle cx="415" cy="101" r="7" fill="#F97316" stroke="#FFFFFF" stroke-width="2"></circle>
+                <circle cx="290" cy="252" r="7" fill="#F97316" stroke="#FFFFFF" stroke-width="2"></circle>
+                <circle cx="575" cy="260" r="7" fill="#F97316" stroke="#FFFFFF" stroke-width="2"></circle>
+                <circle cx="115" cy="107" r="6" fill="#FACC15" stroke="#FFFFFF" stroke-width="1.5"></circle>
+                <circle cx="455" cy="256" r="6" fill="#FACC15" stroke="#FFFFFF" stroke-width="1.5"></circle>
+                <circle cx="222" cy="180" r="6" fill="#FACC15" stroke="#FFFFFF" stroke-width="1.5"></circle>
+              </svg>
+              <div class="absolute bottom-3 left-3 flex items-center gap-3 px-3 py-1.5 rounded bg-light-surface-bright/95 dark:bg-dark-surface-bright/95 border border-light-outline-variant dark:border-dark-outline-variant shadow-sm">
+                <span class="inline-flex items-center gap-1.5 font-label text-label-md text-light-on-surface dark:text-dark-on-surface"><span class="w-2.5 h-2.5 rounded-full bg-severity-high-fill"></span>High</span>
+                <span class="inline-flex items-center gap-1.5 font-label text-label-md text-light-on-surface dark:text-dark-on-surface"><span class="w-2.5 h-2.5 rounded-full bg-severity-medium-fill"></span>Medium</span>
+                <span class="inline-flex items-center gap-1.5 font-label text-label-md text-light-on-surface dark:text-dark-on-surface"><span class="w-2.5 h-2.5 rounded-full bg-severity-low-fill"></span>Low</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Recent Detections (5/12 ~ 40%) -->
+          <article class="lg:col-span-5 bg-light-surface-bright dark:bg-dark-surface-bright border border-light-outline-variant dark:border-dark-outline-variant rounded-md shadow-sm flex flex-col">
+            <header class="px-gutter-md py-3 border-b border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Recent detections</h2>
+              <a href="../defects/Defects.html" data-design-text-token="label-md" class="font-label text-label-md text-light-primary dark:text-dark-primary hover:underline">View all</a>
+            </header>
+            <div class="divide-y divide-light-outline-variant dark:divide-dark-outline-variant flex-1">
+              <a href="../defect-detail/DefectDetail.html" class="flex items-center gap-3 p-3.5 hover:bg-light-surface-container-low/60 dark:hover:bg-dark-surface-container-low/60 transition-colors">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-m-UJpf5REKcU8vqG2ykW8xoaIVaw-OdWHY8RN_Dt2bBHfh0Dt1D5k_o2ppCSJbiApNXvruDTte9_3yKsiOkREnyh0z8C_SgVwUGo0uwejOweOTxPs0wozk7zrNr6dPCIHO9vxYElhB8_8Nt0MVapuKHD0QKrbhya2WVWyVNtWxOMWErq6BTRpj8H_QtyUWIOmUO4cIx-lrJBTDczGjFG7C-BUqewasGXQ-fjSPi8_WdOfUGPCH2MFyaZHh0ggOqT" alt="Pothole on MG Road" class="w-16 h-12 rounded object-cover shrink-0 border border-light-outline-variant dark:border-dark-outline-variant" data-stitch-original-src="7949f219375cfe39===../../images/defect_pothole_mg_road.jpg">
+                <div class="min-w-0 flex-1">
+                  <div class="flex items-center justify-between gap-2">
+                    <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface dark:text-dark-on-surface">Pothole</span>
+                    <span data-design-text-token="label-md" class="px-2 py-0.5 rounded-full bg-light-severity-high-container dark:bg-dark-severity-high-container text-light-on-severity-high-container dark:text-dark-on-severity-high-container font-label text-label-md">High</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">MG Road · <span class="font-mono text-mono-sm tabular-nums">0.95</span> · 08:42</p>
+                </div>
+              </a>
+
+              <a href="../defect-detail/DefectDetail.html" class="flex items-center gap-3 p-3.5 hover:bg-light-surface-container-low/60 dark:hover:bg-dark-surface-container-low/60 transition-colors">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBvrfZCQXnu9dpVXJK9_NV-PX7AdWXAnajUOq8zst6BcJz42izGj2rFqSTEljAezqrBflSZIcNCpydPQdlrds2xdXH4nV7C3VS7T6KfMCgZy8rWruZy41_Y_2gEoldS41RroaqwZwCkMF7vvjk6KipaIygYIzXbJgolB5rxRqK2-jq-qigM9USL_wDsm9Nh7MFjnEx4BPSQAO0Nnw3eLTKgFtynm1q06kWT3P02xGn3a6XgpisT5evzwDmYJOM-Cp5tudU0RSo" alt="Alligator crack on Ring Road" class="w-16 h-12 rounded object-cover shrink-0 border border-light-outline-variant dark:border-dark-outline-variant" data-stitch-original-src="0d6c3656cfed3bd0===../../images/defect_alligator_crack_ring.jpg">
+                <div class="min-w-0 flex-1">
+                  <div class="flex items-center justify-between gap-2">
+                    <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface dark:text-dark-on-surface">Alligator crack</span>
+                    <span data-design-text-token="label-md" class="px-2 py-0.5 rounded-full bg-light-severity-high-container dark:bg-dark-severity-high-container text-light-on-severity-high-container dark:text-dark-on-severity-high-container font-label text-label-md">High</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Ring Road · <span class="font-mono text-mono-sm tabular-nums">0.89</span> · 08:31</p>
+                </div>
+              </a>
+
+              <a href="../defect-detail/DefectDetail.html" class="flex items-center gap-3 p-3.5 hover:bg-light-surface-container-low/60 dark:hover:bg-dark-surface-container-low/60 transition-colors">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCYD48fT4H0rME_iJLHT4tlPxl9_SrlIoyhuJ3pSKWF2BGH0TvGREHjkErrP5dzWYP_nGea1Fs2PDgSfr9l56ofrJ0EomJhtbaoR2392UFDs93Y_PD4phHemWteHnesxzAiEvP3Bz2fb7oAzE1vS165Vbu94eCmSvOCxs9IG-4EiGK7fS2rpWVcf7-g16Lq0H3SRW3ZU2aXO-CO_Zq6BOITZC-EwaRL_lQ3BLF4akWtNisRhHzcTgMteSFv-BbYxp2DDouLV8KxXBe-4asa" alt="Longitudinal crack on Station Road" class="w-16 h-12 rounded object-cover shrink-0 border border-light-outline-variant dark:border-dark-outline-variant" data-stitch-original-src="173abadea22f85f3===../../images/defect_longitudinal_crack_station.jpg">
+                <div class="min-w-0 flex-1">
+                  <div class="flex items-center justify-between gap-2">
+                    <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface dark:text-dark-on-surface">Longitudinal crack</span>
+                    <span data-design-text-token="label-md" class="px-2 py-0.5 rounded-full bg-light-severity-medium-container dark:bg-dark-severity-medium-container text-light-on-severity-medium-container dark:text-dark-on-severity-medium-container font-label text-label-md">Medium</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Station Road · <span class="font-mono text-mono-sm tabular-nums">0.78</span> · 08:19</p>
+                </div>
+              </a>
+
+              <a href="../defect-detail/DefectDetail.html" class="flex items-center gap-3 p-3.5 hover:bg-light-surface-container-low/60 dark:hover:bg-dark-surface-container-low/60 transition-colors">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCjLZ19gHIvsD4wqCbQZV94yYgI7EDtWN4-hlzTZvxjkTaviIvLXxIfeEuZOcPNOcRg8eyk137Cg_vMMKpnN6OY4o9vI2QKuHSVZZ3A_NqhyPvuhHw8OxErkS4LpBjHJrZhZlLpA1K5ii9_IP0F5uSOsS4RzbozFHvzneXuRPr6KdqTOXgNbIIN9mDr3OdXrVQpSdeXVJTku6z67b2OqsDXrkRUv5CqriGNo2R-MSzEjxEyiwKeZBRTrSvEeTbYtcgc_3Tjau1i" alt="Transverse crack on NH-48 Service Road" class="w-16 h-12 rounded object-cover shrink-0 border border-light-outline-variant dark:border-dark-outline-variant" data-stitch-original-src="33da510b5474c7e2===../../images/defect_transverse_crack_nh48.jpg">
+                <div class="min-w-0 flex-1">
+                  <div class="flex items-center justify-between gap-2">
+                    <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface dark:text-dark-on-surface">Transverse crack</span>
+                    <span data-design-text-token="label-md" class="px-2 py-0.5 rounded-full bg-light-severity-low-container dark:bg-dark-severity-low-container text-light-on-severity-low-container dark:text-dark-on-severity-low-container font-label text-label-md">Low</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">NH-48 Service Road · <span class="font-mono text-mono-sm tabular-nums">0.64</span> · 08:05</p>
+                </div>
+              </a>
+            </div>
+          </article>
+        </section>
+
+        <!-- Bottom Row: 3 Charts -->
+        <section class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Line Chart: Defects over time -->
+          <article class="bg-light-surface-bright dark:bg-dark-surface-bright border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col justify-between gap-3">
+            <header class="flex items-center justify-between">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Defects over time</h3>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Last 14 days</span>
+            </header>
+            <svg viewBox="0 0 360 150" class="w-full h-36" role="img" aria-label="Line chart showing defects over the last 14 days">
+              <line x1="20" y1="120" x2="345" y2="120" stroke="#E2E8F0" stroke-width="1"></line>
+              <line x1="20" y1="80" x2="345" y2="80" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 3"></line>
+              <line x1="20" y1="40" x2="345" y2="40" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 3"></line>
+              <polyline fill="none" stroke="#0F4C81" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="25,96 52,88 79,92 106,70 133,76 160,55 187,62 214,48 241,58 268,42 295,52 322,36 342,44"></polyline>
+              <circle cx="342" cy="44" r="4" fill="#14B8A6" stroke="#FFFFFF" stroke-width="1.5"></circle>
+              <text x="20" y="140" fill="#64748B" font-family="Inter, sans-serif" font-size="10">01 Dec</text>
+              <text x="170" y="140" fill="#64748B" font-family="Inter, sans-serif" font-size="10">08 Dec</text>
+              <text x="310" y="140" fill="#64748B" font-family="Inter, sans-serif" font-size="10">15 Dec</text>
+            </svg>
+          </article>
+
+          <!-- Donut Chart: By damage type -->
+          <article class="bg-light-surface-bright dark:bg-dark-surface-bright border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col justify-between gap-3">
+            <header class="flex items-center justify-between">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">By damage type</h3>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">1,284 total</span>
+            </header>
+            <div class="flex items-center gap-gutter-md">
+              <svg viewBox="0 0 120 120" class="w-28 h-28 shrink-0" role="img" aria-label="Donut chart by damage type">
+                <circle cx="60" cy="60" r="44" fill="none" stroke="#E2E8F0" stroke-width="16"></circle>
+                <circle cx="60" cy="60" r="44" fill="none" stroke="#0F4C81" stroke-width="16" stroke-dasharray="110 276" stroke-dashoffset="0" transform="rotate(-90 60 60)"></circle>
+                <circle cx="60" cy="60" r="44" fill="none" stroke="#14B8A6" stroke-width="16" stroke-dasharray="72 276" stroke-dashoffset="-110" transform="rotate(-90 60 60)"></circle>
+                <circle cx="60" cy="60" r="44" fill="none" stroke="#F97316" stroke-width="16" stroke-dasharray="54 276" stroke-dashoffset="-182" transform="rotate(-90 60 60)"></circle>
+                <circle cx="60" cy="60" r="44" fill="none" stroke="#FACC15" stroke-width="16" stroke-dasharray="40 276" stroke-dashoffset="-236" transform="rotate(-90 60 60)"></circle>
+              </svg>
+              <ul class="space-y-1.5 flex-1 text-body-sm">
+                <li class="flex items-center justify-between"><span class="inline-flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-brand-blue"></span>Pothole</span><span class="font-mono text-mono-sm tabular-nums">40%</span></li>
+                <li class="flex items-center justify-between"><span class="inline-flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-accent-teal"></span>Longitudinal</span><span class="font-mono text-mono-sm tabular-nums">26%</span></li>
+                <li class="flex items-center justify-between"><span class="inline-flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-severity-medium-fill"></span>Alligator</span><span class="font-mono text-mono-sm tabular-nums">20%</span></li>
+                <li class="flex items-center justify-between"><span class="inline-flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-severity-low-fill"></span>Transverse</span><span class="font-mono text-mono-sm tabular-nums">14%</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Stacked Bar: By severity -->
+          <article class="bg-light-surface-bright dark:bg-dark-surface-bright border border-light-outline-variant dark:border-dark-outline-variant rounded-md p-gutter-md shadow-sm flex flex-col justify-between gap-3">
+            <header class="flex items-center justify-between">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">By severity</h3>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Top 4 corridors</span>
+            </header>
+            <div class="space-y-3">
+              <div>
+                <div class="flex justify-between text-body-sm mb-1"><span>MG Road</span><span class="font-mono text-mono-sm tabular-nums">312</span></div>
+                <div class="h-2.5 w-full rounded-full overflow-hidden flex bg-light-surface-container-low">
+                  <div class="bg-severity-high-fill h-full" style="width: 34%"></div>
+                  <div class="bg-severity-medium-fill h-full" style="width: 42%"></div>
+                  <div class="bg-severity-low-fill h-full" style="width: 24%"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-body-sm mb-1"><span>Ring Road</span><span class="font-mono text-mono-sm tabular-nums">284</span></div>
+                <div class="h-2.5 w-full rounded-full overflow-hidden flex bg-light-surface-container-low">
+                  <div class="bg-severity-high-fill h-full" style="width: 26%"></div>
+                  <div class="bg-severity-medium-fill h-full" style="width: 46%"></div>
+                  <div class="bg-severity-low-fill h-full" style="width: 28%"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-body-sm mb-1"><span>Station Road</span><span class="font-mono text-mono-sm tabular-nums">218</span></div>
+                <div class="h-2.5 w-full rounded-full overflow-hidden flex bg-light-surface-container-low">
+                  <div class="bg-severity-high-fill h-full" style="width: 22%"></div>
+                  <div class="bg-severity-medium-fill h-full" style="width: 38%"></div>
+                  <div class="bg-severity-low-fill h-full" style="width: 40%"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-body-sm mb-1"><span>NH-48 Service Rd</span><span class="font-mono text-mono-sm tabular-nums">196</span></div>
+                <div class="h-2.5 w-full rounded-full overflow-hidden flex bg-light-surface-container-low">
+                  <div class="bg-severity-high-fill h-full" style="width: 18%"></div>
+                  <div class="bg-severity-medium-fill h-full" style="width: 40%"></div>
+                  <div class="bg-severity-low-fill h-full" style="width: 42%"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+      document.getElementById('theme-toggle')?.addEventListener('click', () => {
+        document.documentElement.classList.toggle('dark');
+        try { localStorage.setItem('roadsense-theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light'); } catch (e) {}
+      });
+      document.getElementById('mobile-menu-btn')?.addEventListener('click', () => {
+        const sb = document.getElementById('sidebar');
+        sb.classList.toggle('hidden');
+        sb.classList.toggle('fixed');
+        sb.classList.toggle('inset-y-0');
+        sb.classList.toggle('left-0');
+        sb.classList.toggle('z-40');
+        sb.classList.toggle('w-60');
+      });
+    });
+  </script>
+
+
+</body></html>

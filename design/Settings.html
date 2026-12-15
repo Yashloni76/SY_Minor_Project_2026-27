@@ -1,0 +1,332 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings — RoadSense</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="729a55da8e96fc9a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-blue': '#0F4C81',
+        'accent-teal': '#14B8A6',
+        'severity-low-fill': '#FACC15',
+        'severity-medium-fill': '#F97316',
+        'severity-high-fill': '#DC2626',
+        'light-primary': '#0F4C81',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D2E4FF',
+        'light-on-primary-container': '#001C37',
+        'light-secondary': '#006B5F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CCFBF1',
+        'light-on-secondary-container': '#003731',
+        'light-tertiary': '#532800',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDE3',
+        'light-on-tertiary-container': '#4E2600',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#7F1D1D',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F8FAFC',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-surface-container-highest': '#94A3B8',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#E2E8F0',
+        'light-inverse-surface': '#1E293B',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#A0C9FF',
+        'light-severity-low': '#735C00',
+        'light-on-severity-low': '#FFFFFF',
+        'light-severity-low-container': '#FEF9C3',
+        'light-on-severity-low-container': '#713F12',
+        'light-severity-medium': '#9D4300',
+        'light-on-severity-medium': '#FFFFFF',
+        'light-severity-medium-container': '#FFEDD5',
+        'light-on-severity-medium-container': '#7C2D12',
+        'light-severity-high': '#DC2626',
+        'light-on-severity-high': '#FFFFFF',
+        'light-severity-high-container': '#FEE2E2',
+        'light-on-severity-high-container': '#7F1D1D',
+        'light-status-new': '#0053DB',
+        'light-on-status-new': '#FFFFFF',
+        'light-status-new-container': '#DBEAFE',
+        'light-on-status-new-container': '#1E3A8A',
+        'light-status-review': '#732EE4',
+        'light-on-status-review': '#FFFFFF',
+        'light-status-review-container': '#F3E8FF',
+        'light-on-status-review-container': '#4C1D95',
+        'light-status-confirmed': '#904D00',
+        'light-on-status-confirmed': '#FFFFFF',
+        'light-status-confirmed-container': '#FEF3C7',
+        'light-on-status-confirmed-container': '#78350F',
+        'light-status-repaired': '#006E2D',
+        'light-on-status-repaired': '#FFFFFF',
+        'light-status-repaired-container': '#DCFCE7',
+        'light-on-status-repaired-container': '#14532D',
+        'light-status-rejected': '#475569',
+        'light-on-status-rejected': '#FFFFFF',
+        'light-status-rejected-container': '#F1F5F9',
+        'light-on-status-rejected-container': '#334155',
+        'dark-primary': '#A0C9FF',
+        'dark-on-primary': '#00325A',
+        'dark-primary-container': '#0F4C81',
+        'dark-on-primary-container': '#D2E4FF',
+        'dark-secondary': '#4FDBC8',
+        'dark-on-secondary': '#003731',
+        'dark-secondary-container': '#005048',
+        'dark-on-secondary-container': '#CCFBF1',
+        'dark-tertiary': '#FFB780',
+        'dark-on-tertiary': '#4E2600',
+        'dark-tertiary-container': '#743B00',
+        'dark-on-tertiary-container': '#FFEDE3',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#7F1D1D',
+        'dark-error-container': '#991B1B',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#0B1120',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#0F172A',
+        'dark-surface-dim': '#0B1120',
+        'dark-surface-bright': '#1E293B',
+        'dark-surface-container-lowest': '#0F172A',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#263349',
+        'dark-surface-container-high': '#334155',
+        'dark-surface-container-highest': '#475569',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+        'dark-inverse-surface': '#F1F5F9',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#0F4C81',
+        'dark-severity-low': '#FACC15',
+        'dark-on-severity-low': '#3C2F00',
+        'dark-severity-low-container': '#574500',
+        'dark-on-severity-low-container': '#FEF9C3',
+        'dark-severity-medium': '#FB923C',
+        'dark-on-severity-medium': '#431407',
+        'dark-severity-medium-container': '#7C2D12',
+        'dark-on-severity-medium-container': '#FFEDD5',
+        'dark-severity-high': '#FCA5A5',
+        'dark-on-severity-high': '#7F1D1D',
+        'dark-severity-high-container': '#991B1B',
+        'dark-on-severity-high-container': '#FEE2E2',
+        'dark-status-new': '#93C5FD',
+        'dark-on-status-new': '#1E3A8A',
+        'dark-status-new-container': '#1E40AF',
+        'dark-on-status-new-container': '#DBEAFE',
+        'dark-status-review': '#D8B4FE',
+        'dark-on-status-review': '#3B0764',
+        'dark-status-review-container': '#581C87',
+        'dark-on-status-review-container': '#F3E8FF',
+        'dark-status-confirmed': '#FCD34D',
+        'dark-on-status-confirmed': '#451A03',
+        'dark-status-confirmed-container': '#78350F',
+        'dark-on-status-confirmed-container': '#FEF3C7',
+        'dark-status-repaired': '#86EFAC',
+        'dark-on-status-repaired': '#052E16',
+        'dark-status-repaired-container': '#14532D',
+        'dark-on-status-repaired-container': '#DCFCE7',
+        'dark-status-rejected': '#CBD5E1',
+        'dark-on-status-rejected': '#1E293B',
+        'dark-status-rejected-container': '#334155',
+        'dark-on-status-rejected-container': '#F1F5F9',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>[hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-background dark:text-dark-on-background font-body antialiased">
+  <div class="min-h-screen flex bg-light-background dark:bg-dark-background">
+    <aside id="sidebar" class="hidden lg:flex lg:w-60 shrink-0 min-h-screen flex-col bg-light-surface-bright dark:bg-dark-surface border-r border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="h-16 px-gutter-md flex items-center justify-between border-b border-light-outline-variant dark:border-dark-outline-variant">
+        <a href="../overview/Overview.html" class="flex items-center gap-2.5">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded bg-light-primary text-light-on-primary"><i data-lucide="radar" class="w-4 h-4" aria-hidden="true"></i></span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">RoadSense</span>
+        </a>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-1.5 py-0.5 rounded bg-light-secondary-container text-light-on-secondary-container">GIS</span>
+      </div>
+      <nav aria-label="Primary navigation" class="flex-1 p-gutter-sm space-y-1">
+        <a href="../overview/Overview.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg"><i data-lucide="layout-dashboard" class="w-4 h-4" aria-hidden="true"></i><span>Overview</span></a>
+        <a href="../live-map/LiveMap.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg"><i data-lucide="map" class="w-4 h-4" aria-hidden="true"></i><span>Live Map</span></a>
+        <a href="../defects/Defects.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg"><i data-lucide="alert-triangle" class="w-4 h-4" aria-hidden="true"></i><span>Defects</span></a>
+        <a href="../review-queue/ReviewQueue.html" class="flex items-center justify-between gap-2 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg"><span class="flex items-center gap-3"><i data-lucide="check-square" class="w-4 h-4" aria-hidden="true"></i><span>Review Queue</span></span><span class="font-mono text-mono-sm px-1.5 py-0.5 rounded-full bg-light-status-review-container text-light-on-status-review-container tabular-nums">86</span></a>
+        <a href="../trips/Trips.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg"><i data-lucide="route" class="w-4 h-4" aria-hidden="true"></i><span>Trips</span></a>
+        <a href="../devices/Devices.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg"><i data-lucide="cpu" class="w-4 h-4" aria-hidden="true"></i><span>Devices</span></a>
+        <a href="../reports/Reports.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg"><i data-lucide="bar-chart-3" class="w-4 h-4" aria-hidden="true"></i><span>Reports</span></a>
+        <a href="../settings/Settings.html" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded bg-light-primary-container text-light-on-primary-container font-label text-label-lg"><i data-lucide="settings" class="w-4 h-4" aria-hidden="true"></i><span>Settings</span></a>
+      </nav>
+    </aside>
+
+    <div class="flex-1 min-w-0 flex flex-col">
+      <header class="h-16 bg-light-surface-bright dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant px-gutter-md lg:px-gutter-lg flex items-center justify-between gap-gutter-md sticky top-0 z-20">
+        <div class="flex items-center gap-3">
+          <button type="button" id="mobile-menu-btn" aria-label="Toggle navigation" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant"><i data-lucide="menu" class="w-4 h-4" aria-hidden="true"></i></button>
+          <h1 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">System settings</h1>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="theme-toggle" type="button" aria-label="Toggle dark mode" class="inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant"><i data-lucide="moon" class="w-4 h-4" aria-hidden="true"></i></button>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAfue9eXz96xoqrPbvb72oWDdwMBsaebbF6oYgJfolM6gu78JKideGL3VT4wnOtyEN287uoCA4oOc-BdChCyXotUXwIRB3zaLoDgtXn3EblJMQKxmmwRv75wgN9qf1UMmxzcwsd_hkajik4FAiDeGBpxxFiti6mFO6oT6A5mR-FhzhZC3DztX_pu4X_H61uh4s7OqRuC3eqxsaRWHrfw7rtwZUf7L_J4sVtoOy7is-lgBMCnhSxigfMML4" alt="Arjun Mehta" class="w-8 h-8 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="b255dcf097dfc1f1===../../images/engineer_avatar.jpg">
+        </div>
+      </header>
+
+      <main class="flex-1 p-gutter-md lg:p-gutter-lg space-y-gutter-lg max-w-5xl w-full mx-auto">
+        <!-- Settings Tabs -->
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+          <div role="tablist" aria-label="Settings sections" class="flex items-center gap-gutter-lg border-b border-light-outline-variant overflow-x-auto">
+            <button role="tab" data-tab="detection" aria-selected="true" class="pb-3 border-b-2 border-light-primary text-light-primary font-label text-label-lg whitespace-nowrap">Detection</button>
+            <button role="tab" data-tab="map" aria-selected="false" class="pb-3 border-b-2 border-transparent text-light-on-surface-variant font-label text-label-lg whitespace-nowrap">Map</button>
+            <button role="tab" data-tab="sync" aria-selected="false" class="pb-3 border-b-2 border-transparent text-light-on-surface-variant font-label text-label-lg whitespace-nowrap">Sync</button>
+            <button role="tab" data-tab="users" aria-selected="false" class="pb-3 border-b-2 border-transparent text-light-on-surface-variant font-label text-label-lg whitespace-nowrap">Users</button>
+            <button role="tab" data-tab="notifications" aria-selected="false" class="pb-3 border-b-2 border-transparent text-light-on-surface-variant font-label text-label-lg whitespace-nowrap">Notifications</button>
+            <button role="tab" data-tab="appearance" aria-selected="false" class="pb-3 border-b-2 border-transparent text-light-on-surface-variant font-label text-label-lg whitespace-nowrap">Appearance</button>
+          </div>
+        </div>
+
+        <!-- Active Detection Panel + Quick Summary of Other Settings -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">
+          <article class="lg:col-span-7 bg-light-surface-bright dark:bg-dark-surface-bright border border-light-outline-variant rounded-md p-gutter-lg shadow-sm space-y-gutter-md">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md">Detection &amp; merging</h2>
+            <div class="space-y-1.5">
+              <div class="flex justify-between text-body-sm"><label for="min-conf">Minimum confidence threshold</label><span class="font-mono tabular-nums font-semibold">0.52</span></div>
+              <input id="min-conf" type="range" min="0.5" max="0.95" step="0.01" value="0.52" class="w-full accent-brand-blue">
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md text-body-sm">
+              <div class="space-y-1"><label for="merge-radius" class="block font-label text-label-md">Duplicate merge radius (m)</label><input id="merge-radius" type="number" step="0.5" value="2.5" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low font-mono"></div>
+              <div class="space-y-1"><label for="high-thresh" class="block font-label text-label-md">High severity area (m²)</label><input id="high-thresh" type="number" step="0.05" value="0.30" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low font-mono"></div>
+            </div>
+            <div class="pt-2 border-t border-light-outline-variant grid grid-cols-1 sm:grid-cols-2 gap-gutter-md text-body-sm">
+              <div class="space-y-1"><label for="upload-int" class="block font-label text-label-md">Sync upload interval</label><select id="upload-int" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low"><option>Every 5 minutes</option><option selected>Every 15 minutes</option></select></div>
+              <div class="space-y-1"><label for="batch-size" class="block font-label text-label-md">Batch size (events)</label><input id="batch-size" type="number" value="50" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low font-mono"></div>
+            </div>
+          </article>
+
+          <article class="lg:col-span-5 bg-light-surface-bright dark:bg-dark-surface-bright border border-light-outline-variant rounded-md p-gutter-lg shadow-sm space-y-gutter-md">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md">Notifications &amp; appearance</h2>
+            <label class="flex items-center justify-between gap-3 text-body-sm"><span>Alert on new high-severity defect</span><input type="checkbox" checked class="rounded text-light-primary"></label>
+            <label class="flex items-center justify-between gap-3 text-body-sm"><span>Alert when edge device goes offline</span><input type="checkbox" checked class="rounded text-light-primary"></label>
+            <div class="pt-2 border-t border-light-outline-variant flex items-center justify-between">
+              <span class="text-body-sm">Interface theme</span>
+              <button type="button" id="appearance-toggle" class="px-3 py-1.5 rounded border border-light-outline-variant font-label text-label-md">Toggle Light / Dark</button>
+            </div>
+          </article>
+        </section>
+
+        <!-- Users Table -->
+        <section class="bg-light-surface-bright dark:bg-dark-surface-bright border border-light-outline-variant rounded-md shadow-sm overflow-hidden">
+          <header class="px-gutter-md py-3 border-b border-light-outline-variant flex items-center justify-between">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md">Team members</h2>
+            <button type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-label-md"><i data-lucide="user-plus" class="w-4 h-4" aria-hidden="true"></i>Invite user</button>
+          </header>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-body-sm">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant font-label text-label-md text-light-on-surface-variant">
+                <tr><th class="px-gutter-md py-2.5">Name</th><th class="px-gutter-md py-2.5">Email</th><th class="px-gutter-md py-2.5">Role</th></tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant">
+                <tr><td class="px-gutter-md py-2.5 font-medium">Arjun Mehta</td><td class="px-gutter-md py-2.5 font-mono text-mono-sm">arjun.mehta@roadsense.gov.in</td><td class="px-gutter-md py-2.5"><span class="px-2 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md">Admin</span></td></tr>
+                <tr><td class="px-gutter-md py-2.5 font-medium">Priya Nair</td><td class="px-gutter-md py-2.5 font-mono text-mono-sm">priya.nair@roadsense.gov.in</td><td class="px-gutter-md py-2.5"><span class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">Engineer</span></td></tr>
+                <tr><td class="px-gutter-md py-2.5 font-medium">Vikram Rao</td><td class="px-gutter-md py-2.5 font-mono text-mono-sm">vikram.rao@roadsense.gov.in</td><td class="px-gutter-md py-2.5"><span class="px-2 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-md">Viewer</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+      const toggleTheme = () => {
+        document.documentElement.classList.toggle('dark');
+        try { localStorage.setItem('roadsense-theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light'); } catch (e) {}
+      };
+      document.getElementById('theme-toggle')?.addEventListener('click', toggleTheme);
+      document.getElementById('appearance-toggle')?.addEventListener('click', toggleTheme);
+      document.getElementById('mobile-menu-btn')?.addEventListener('click', () => {
+        const sb = document.getElementById('sidebar');
+        sb.classList.toggle('hidden'); sb.classList.toggle('fixed'); sb.classList.toggle('inset-y-0'); sb.classList.toggle('left-0'); sb.classList.toggle('z-40'); sb.classList.toggle('w-60');
+      });
+    });
+  </script>
+
+
+</body></html>

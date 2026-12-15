@@ -1,0 +1,368 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Devices &amp; Sync — RoadSense</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="729a55da8e96fc9a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-blue': '#0F4C81',
+        'accent-teal': '#14B8A6',
+        'severity-low-fill': '#FACC15',
+        'severity-medium-fill': '#F97316',
+        'severity-high-fill': '#DC2626',
+        'light-primary': '#0F4C81',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D2E4FF',
+        'light-on-primary-container': '#001C37',
+        'light-secondary': '#006B5F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CCFBF1',
+        'light-on-secondary-container': '#003731',
+        'light-tertiary': '#532800',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDE3',
+        'light-on-tertiary-container': '#4E2600',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#7F1D1D',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F8FAFC',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-surface-container-highest': '#94A3B8',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#E2E8F0',
+        'light-inverse-surface': '#1E293B',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#A0C9FF',
+        'light-severity-low': '#735C00',
+        'light-on-severity-low': '#FFFFFF',
+        'light-severity-low-container': '#FEF9C3',
+        'light-on-severity-low-container': '#713F12',
+        'light-severity-medium': '#9D4300',
+        'light-on-severity-medium': '#FFFFFF',
+        'light-severity-medium-container': '#FFEDD5',
+        'light-on-severity-medium-container': '#7C2D12',
+        'light-severity-high': '#DC2626',
+        'light-on-severity-high': '#FFFFFF',
+        'light-severity-high-container': '#FEE2E2',
+        'light-on-severity-high-container': '#7F1D1D',
+        'light-status-new': '#0053DB',
+        'light-on-status-new': '#FFFFFF',
+        'light-status-new-container': '#DBEAFE',
+        'light-on-status-new-container': '#1E3A8A',
+        'light-status-review': '#732EE4',
+        'light-on-status-review': '#FFFFFF',
+        'light-status-review-container': '#F3E8FF',
+        'light-on-status-review-container': '#4C1D95',
+        'light-status-confirmed': '#904D00',
+        'light-on-status-confirmed': '#FFFFFF',
+        'light-status-confirmed-container': '#FEF3C7',
+        'light-on-status-confirmed-container': '#78350F',
+        'light-status-repaired': '#006E2D',
+        'light-on-status-repaired': '#FFFFFF',
+        'light-status-repaired-container': '#DCFCE7',
+        'light-on-status-repaired-container': '#14532D',
+        'light-status-rejected': '#475569',
+        'light-on-status-rejected': '#FFFFFF',
+        'light-status-rejected-container': '#F1F5F9',
+        'light-on-status-rejected-container': '#334155',
+        'dark-primary': '#A0C9FF',
+        'dark-on-primary': '#00325A',
+        'dark-primary-container': '#0F4C81',
+        'dark-on-primary-container': '#D2E4FF',
+        'dark-secondary': '#4FDBC8',
+        'dark-on-secondary': '#003731',
+        'dark-secondary-container': '#005048',
+        'dark-on-secondary-container': '#CCFBF1',
+        'dark-tertiary': '#FFB780',
+        'dark-on-tertiary': '#4E2600',
+        'dark-tertiary-container': '#743B00',
+        'dark-on-tertiary-container': '#FFEDE3',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#7F1D1D',
+        'dark-error-container': '#991B1B',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#0B1120',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#0F172A',
+        'dark-surface-dim': '#0B1120',
+        'dark-surface-bright': '#1E293B',
+        'dark-surface-container-lowest': '#0F172A',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#263349',
+        'dark-surface-container-high': '#334155',
+        'dark-surface-container-highest': '#475569',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+        'dark-inverse-surface': '#F1F5F9',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#0F4C81',
+        'dark-severity-low': '#FACC15',
+        'dark-on-severity-low': '#3C2F00',
+        'dark-severity-low-container': '#574500',
+        'dark-on-severity-low-container': '#FEF9C3',
+        'dark-severity-medium': '#FB923C',
+        'dark-on-severity-medium': '#431407',
+        'dark-severity-medium-container': '#7C2D12',
+        'dark-on-severity-medium-container': '#FFEDD5',
+        'dark-severity-high': '#FCA5A5',
+        'dark-on-severity-high': '#7F1D1D',
+        'dark-severity-high-container': '#991B1B',
+        'dark-on-severity-high-container': '#FEE2E2',
+        'dark-status-new': '#93C5FD',
+        'dark-on-status-new': '#1E3A8A',
+        'dark-status-new-container': '#1E40AF',
+        'dark-on-status-new-container': '#DBEAFE',
+        'dark-status-review': '#D8B4FE',
+        'dark-on-status-review': '#3B0764',
+        'dark-status-review-container': '#581C87',
+        'dark-on-status-review-container': '#F3E8FF',
+        'dark-status-confirmed': '#FCD34D',
+        'dark-on-status-confirmed': '#451A03',
+        'dark-status-confirmed-container': '#78350F',
+        'dark-on-status-confirmed-container': '#FEF3C7',
+        'dark-status-repaired': '#86EFAC',
+        'dark-on-status-repaired': '#052E16',
+        'dark-status-repaired-container': '#14532D',
+        'dark-on-status-repaired-container': '#DCFCE7',
+        'dark-status-rejected': '#CBD5E1',
+        'dark-on-status-rejected': '#1E293B',
+        'dark-status-rejected-container': '#334155',
+        'dark-on-status-rejected-container': '#F1F5F9',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>[hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-background dark:text-dark-on-background font-body antialiased">
+  <div class="min-h-screen flex bg-light-background dark:bg-dark-background">
+    <aside id="sidebar" class="hidden lg:flex lg:w-60 shrink-0 min-h-screen flex-col bg-light-surface-bright dark:bg-dark-surface border-r border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="h-16 px-gutter-md flex items-center justify-between border-b border-light-outline-variant dark:border-dark-outline-variant">
+        <a href="../overview/Overview.html" class="flex items-center gap-2.5">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded bg-light-primary text-light-on-primary"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="radar" class="lucide lucide-radar w-4 h-4" aria-hidden="true"><path d="M19.07 4.93A10 10 0 0 0 6.99 3.34"></path><path d="M4 6h.01"></path><path d="M2.29 9.62A10 10 0 1 0 21.31 8.35"></path><path d="M16.24 7.76A6 6 0 1 0 8.23 16.67"></path><path d="M12 18h.01"></path><path d="M17.99 11.66A6 6 0 0 1 15.77 16.67"></path><circle cx="12" cy="12" r="2"></circle><path d="m13.41 10.59 5.66-5.66"></path></svg></span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">RoadSense</span>
+        </a>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-1.5 py-0.5 rounded bg-light-secondary-container text-light-on-secondary-container">GIS</span>
+      </div>
+      <nav aria-label="Primary navigation" class="flex-1 p-gutter-sm space-y-1">
+        <a href="../overview/Overview.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="layout-dashboard" class="lucide lucide-layout-dashboard w-4 h-4" aria-hidden="true"><rect width="7" height="9" x="3" y="3" rx="1"></rect><rect width="7" height="5" x="14" y="3" rx="1"></rect><rect width="7" height="9" x="14" y="12" rx="1"></rect><rect width="7" height="5" x="3" y="16" rx="1"></rect></svg><span>Overview</span></a>
+        <a href="../live-map/LiveMap.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="map" class="lucide lucide-map w-4 h-4" aria-hidden="true"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"></path><path d="M15 5.764v15"></path><path d="M9 3.236v15"></path></svg><span>Live Map</span></a>
+        <a href="../defects/Defects.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="alert-triangle" class="lucide lucide-alert-triangle w-4 h-4" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"></path><path d="M12 9v4"></path><path d="M12 17h.01"></path></svg><span>Defects</span></a>
+        <a href="../review-queue/ReviewQueue.html" class="flex items-center justify-between gap-2 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg"><span class="flex items-center gap-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check-square" class="lucide lucide-check-square w-4 h-4" aria-hidden="true"><path d="M21 10.656V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12.344"></path><path d="m9 11 3 3L22 4"></path></svg><span>Review Queue</span></span><span class="font-mono text-mono-sm px-1.5 py-0.5 rounded-full bg-light-status-review-container text-light-on-status-review-container tabular-nums">86</span></a>
+        <a href="../trips/Trips.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="route" class="lucide lucide-route w-4 h-4" aria-hidden="true"><circle cx="6" cy="19" r="3"></circle><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"></path><circle cx="18" cy="5" r="3"></circle></svg><span>Trips</span></a>
+        <a href="../devices/Devices.html" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded bg-light-primary-container text-light-on-primary-container font-label text-label-lg"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="cpu" class="lucide lucide-cpu w-4 h-4" aria-hidden="true"><path d="M12 20v2"></path><path d="M12 2v2"></path><path d="M17 20v2"></path><path d="M17 2v2"></path><path d="M2 12h2"></path><path d="M2 17h2"></path><path d="M2 7h2"></path><path d="M20 12h2"></path><path d="M20 17h2"></path><path d="M20 7h2"></path><path d="M7 20v2"></path><path d="M7 2v2"></path><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="8" y="8" width="8" height="8" rx="1"></rect></svg><span>Devices</span></a>
+        <a href="../reports/Reports.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="bar-chart-3" class="lucide lucide-bar-chart-3 w-4 h-4" aria-hidden="true"><path d="M3 3v16a2 2 0 0 0 2 2h16"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg><span>Reports</span></a>
+        <a href="../settings/Settings.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-lg"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="settings" class="lucide lucide-settings w-4 h-4" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"></path><circle cx="12" cy="12" r="3"></circle></svg><span>Settings</span></a>
+      </nav>
+    </aside>
+
+    <div class="flex-1 min-w-0 flex flex-col">
+      <header class="h-16 bg-light-surface-bright dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant px-gutter-md lg:px-gutter-lg flex items-center justify-between gap-gutter-md sticky top-0 z-20">
+        <div class="flex items-center gap-3">
+          <button type="button" id="mobile-menu-btn" aria-label="Toggle navigation" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="menu" class="lucide lucide-menu w-4 h-4" aria-hidden="true"><path d="M4 12h16"></path><path d="M4 18h16"></path><path d="M4 6h16"></path></svg></button>
+          <h1 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Onboard edge devices &amp; sync</h1>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <button id="theme-toggle" type="button" aria-label="Toggle dark mode" class="inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="moon" class="lucide lucide-moon w-4 h-4" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg></button>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAfue9eXz96xoqrPbvb72oWDdwMBsaebbF6oYgJfolM6gu78JKideGL3VT4wnOtyEN287uoCA4oOc-BdChCyXotUXwIRB3zaLoDgtXn3EblJMQKxmmwRv75wgN9qf1UMmxzcwsd_hkajik4FAiDeGBpxxFiti6mFO6oT6A5mR-FhzhZC3DztX_pu4X_H61uh4s7OqRuC3eqxsaRWHrfw7rtwZUf7L_J4sVtoOy7is-lgBMCnhSxigfMML4" alt="Arjun Mehta" class="w-8 h-8 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="b255dcf097dfc1f1===../../images/engineer_avatar.jpg">
+        </div>
+      </header>
+
+      <main class="flex-1 p-gutter-md lg:p-gutter-lg space-y-gutter-lg max-w-[1440px] w-full mx-auto">
+        <!-- Amber Offline Banner Example -->
+        <div role="alert" class="flex flex-wrap items-center justify-between gap-3 px-gutter-md py-3 rounded-md bg-light-status-confirmed-container text-light-on-status-confirmed-container border border-light-status-confirmed/30">
+          <div class="flex items-center gap-2.5">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="wifi-off" class="lucide lucide-wifi-off w-4 h-4 shrink-0" aria-hidden="true"><path d="M12 20h.01"></path><path d="M8.5 16.429a5 5 0 0 1 7 0"></path><path d="M5 12.859a10 10 0 0 1 5.17-2.69"></path><path d="M19 12.859a10 10 0 0 0-2.007-1.523"></path><path d="M2 8.82a15 15 0 0 1 4.177-2.643"></path><path d="M22 8.82a15 15 0 0 0-11.288-3.764"></path><path d="m2 2 20 20"></path></svg>
+            <span class="font-label text-label-lg">Working offline, events saved locally</span>
+            <span class="font-body text-body-sm">— Edge Laptop 02 (BUS-023) is queued for automatic upload when cellular link resumes.</span>
+          </div>
+        </div>
+
+        <!-- Device Cards -->
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-stretch">
+          <!-- Edge Laptop 01 (Syncing / Online) -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-bright dark:bg-dark-surface-bright border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <div class="space-y-gutter-md">
+              <header class="flex items-start justify-between gap-2">
+                <div>
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg">Edge Device 01</h2>
+                  <p class="font-mono text-mono-sm text-light-on-surface-variant">BUS-017 · Model: yolo11s-v3</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-light-status-repaired-container text-light-on-status-repaired-container font-label text-label-md inline-flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="refresh-cw" class="lucide lucide-refresh-cw w-3.5 h-3.5" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"></path><path d="M21 3v5h-5"></path><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"></path><path d="M8 16H3v5"></path></svg>Syncing</span>
+              </header>
+
+              <div class="space-y-1.5">
+                <div class="flex justify-between text-body-sm"><span>Pending events to upload</span><span class="font-mono tabular-nums font-semibold">38 events (62%)</span></div>
+                <div class="h-2 w-full rounded-full bg-light-surface-container overflow-hidden"><div class="h-full bg-accent-teal" style="width: 62%"></div></div>
+              </div>
+
+              <dl class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-body-sm pt-1">
+                <div><dt class="text-light-on-surface-variant">Last sync</dt><dd class="font-mono tabular-nums">12m ago</dd></div>
+                <div><dt class="text-light-on-surface-variant">GPS fix</dt><dd class="font-semibold text-light-status-repaired">3D RTK (1.2 m)</dd></div>
+                <div><dt class="text-light-on-surface-variant">Camera</dt><dd class="font-semibold text-light-status-repaired">Active · 1080p</dd></div>
+                <div><dt class="text-light-on-surface-variant">Storage used</dt><dd class="font-mono tabular-nums">118 / 256 GB</dd></div>
+                <div><dt class="text-light-on-surface-variant">CPU / GPU load</dt><dd class="font-mono tabular-nums">44% / 68%</dd></div>
+                <div><dt class="text-light-on-surface-variant">Inference FPS</dt><dd class="font-mono tabular-nums">28.4 FPS</dd></div>
+              </dl>
+            </div>
+            <footer class="pt-3 border-t border-light-outline-variant flex items-center justify-end gap-2">
+              <button type="button" class="px-3 py-2 rounded border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container-low">Download logs</button>
+              <button type="button" class="px-3 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:opacity-95">Force sync</button>
+            </footer>
+          </article>
+
+          <!-- Edge Laptop 02 (Offline) -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-bright dark:bg-dark-surface-bright border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <div class="space-y-gutter-md">
+              <header class="flex items-start justify-between gap-2">
+                <div>
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg"></h2><h2 data-design-text-token="title-lg" class="font-title text-title-lg" spellcheck="false" style="--tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246 / 0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; letter-spacing: normal; user-select: text !important; outline: none !important; box-shadow: none !important;">Edge Device 02</h2>
+                  <p class="font-mono text-mono-sm text-light-on-surface-variant">BUS-023 · Model: yolo11s-v3</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-light-status-confirmed-container text-light-on-status-confirmed-container font-label text-label-md inline-flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="wifi-off" class="lucide lucide-wifi-off w-3.5 h-3.5" aria-hidden="true"><path d="M12 20h.01"></path><path d="M8.5 16.429a5 5 0 0 1 7 0"></path><path d="M5 12.859a10 10 0 0 1 5.17-2.69"></path><path d="M19 12.859a10 10 0 0 0-2.007-1.523"></path><path d="M2 8.82a15 15 0 0 1 4.177-2.643"></path><path d="M22 8.82a15 15 0 0 0-11.288-3.764"></path><path d="m2 2 20 20"></path></svg>Offline</span>
+              </header>
+
+              <div class="space-y-1.5">
+                <div class="flex justify-between text-body-sm"><span>Pending events saved locally</span><span class="font-mono tabular-nums font-semibold">142 events</span></div>
+                <div class="h-2 w-full rounded-full bg-light-surface-container overflow-hidden"><div class="h-full bg-severity-medium-fill" style="width: 100%"></div></div>
+              </div>
+
+              <dl class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-body-sm pt-1">
+                <div><dt class="text-light-on-surface-variant">Last sync</dt><dd class="font-mono tabular-nums">1h 45m ago</dd></div>
+                <div><dt class="text-light-on-surface-variant">GPS fix</dt><dd class="font-semibold text-light-status-repaired">3D Fix (1.8 m)</dd></div>
+                <div><dt class="text-light-on-surface-variant">Camera</dt><dd class="font-semibold text-light-status-repaired">Active · 1080p</dd></div>
+                <div><dt class="text-light-on-surface-variant">Storage used</dt><dd class="font-mono tabular-nums">164 / 256 GB</dd></div>
+                <div><dt class="text-light-on-surface-variant">CPU / GPU load</dt><dd class="font-mono tabular-nums">49% / 72%</dd></div>
+                <div><dt class="text-light-on-surface-variant">Inference FPS</dt><dd class="font-mono tabular-nums">26.9 FPS</dd></div>
+              </dl>
+            </div>
+            <footer class="pt-3 border-t border-light-outline-variant flex items-center justify-end gap-2">
+              <button type="button" class="px-3 py-2 rounded border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container-low">Download logs</button>
+              <button type="button" disabled title="Unavailable while offline" class="px-3 py-2 rounded bg-light-primary/40 text-light-on-primary font-label text-label-md cursor-not-allowed opacity-60">Force sync</button>
+            </footer>
+          </article>
+        </section>
+
+        <!-- Sync Log Timeline -->
+        <section class="bg-light-surface-bright dark:bg-dark-surface-bright border border-light-outline-variant rounded-md shadow-sm overflow-hidden">
+          <header class="px-gutter-md py-3 border-b border-light-outline-variant flex items-center justify-between">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md">Sync log</h2>
+            <span class="font-label text-label-md text-light-on-surface-variant">Recent batch uploads</span>
+          </header>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-body-sm">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant font-label text-label-md text-light-on-surface-variant">
+                <tr>
+                  <th class="px-gutter-md py-2.5">Timestamp</th>
+                  <th class="px-gutter-md py-2.5">Device / Bus</th>
+                  <th class="px-gutter-md py-2.5">Batch size</th>
+                  <th class="px-gutter-md py-2.5">Result</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant">
+                <tr><td class="px-gutter-md py-2.5 font-mono tabular-nums">15 Dec, 08:48</td><td class="px-gutter-md py-2.5 font-mono">Edge Laptop 01 (BUS-017)</td><td class="px-gutter-md py-2.5 font-mono tabular-nums">50 events</td><td class="px-gutter-md py-2.5"><span class="px-2 py-0.5 rounded-full bg-light-status-repaired-container text-light-on-status-repaired-container font-label text-label-md">Success</span></td></tr>
+                <tr><td class="px-gutter-md py-2.5 font-mono tabular-nums">15 Dec, 08:12</td><td class="px-gutter-md py-2.5 font-mono">Edge Laptop 02 (BUS-023)</td><td class="px-gutter-md py-2.5 font-mono tabular-nums">42 events</td><td class="px-gutter-md py-2.5"><span class="px-2 py-0.5 rounded-full bg-light-status-confirmed-container text-light-on-status-confirmed-container font-label text-label-md">Retry</span></td></tr>
+                <tr><td class="px-gutter-md py-2.5 font-mono tabular-nums">15 Dec, 07:45</td><td class="px-gutter-md py-2.5 font-mono">Edge Laptop 02 (BUS-023)</td><td class="px-gutter-md py-2.5 font-mono tabular-nums">42 events</td><td class="px-gutter-md py-2.5"><span class="px-2 py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-md">Failed</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+      document.getElementById('theme-toggle')?.addEventListener('click', () => {
+        document.documentElement.classList.toggle('dark');
+        try { localStorage.setItem('roadsense-theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light'); } catch (e) {}
+      });
+      document.getElementById('mobile-menu-btn')?.addEventListener('click', () => {
+        const sb = document.getElementById('sidebar');
+        sb.classList.toggle('hidden'); sb.classList.toggle('fixed'); sb.classList.toggle('inset-y-0'); sb.classList.toggle('left-0'); sb.classList.toggle('z-40'); sb.classList.toggle('w-60');
+      });
+    });
+  </script>
+
+
+<iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe></body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "RoadSense — Municipal GIS Road Inspection",
+  "description": "Automated transit-corridor road surface defect detection, GIS mapping, verification queue, and fleet telemetry dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

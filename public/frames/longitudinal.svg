@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="skyL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <linearGradient id="asphaltL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <filter id="grainL">
+      <feTurbulence type="fractalNoise" baseFrequency="0.78" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.14"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1280" height="150" fill="url(#skyL)"/>
+  <polygon points="0,150 220,150 0,340" fill="#64748B"/>
+  <polygon points="1060,150 1280,150 1280,340" fill="#64748B"/>
+  <polygon points="220,150 1060,150 1280,340 1280,720 0,720 0,340" fill="url(#asphaltL)"/>
+  <rect y="150" width="1280" height="570" filter="url(#grainL)"/>
+  <line x1="255" y1="150" x2="20" y2="720" stroke="#E2E8F0" stroke-width="6" opacity="0.58"/>
+  <line x1="1025" y1="150" x2="1260" y2="720" stroke="#E2E8F0" stroke-width="6" opacity="0.58"/>
+  <!-- Longitudinal wheel-path seam crack -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M552,215 L546,265 L560,318 L544,378 L562,442 L538,512 L554,588 L542,670" stroke="#090D16" stroke-width="7"/>
+    <path d="M555,215 L549,265 L563,318 L547,378 L565,442 L541,512 L557,588 L545,670" stroke="#64748B" stroke-width="2" opacity="0.5"/>
+    <path d="M560,318 L590,342 M544,378 L512,402 M562,442 L595,468 M538,512 L505,538" stroke="#0F172A" stroke-width="3.5"/>
+  </g>
+  <rect x="0" y="0" width="1280" height="40" fill="#020617" opacity="0.72"/>
+  <text x="20" y="25" fill="#E2E8F0" font-family="monospace" font-size="16" font-weight="600">ROADSENSE EDGE CAM-01 · 1080p · FORWARD LANE</text>
+  <text x="1260" y="25" text-anchor="end" fill="#94A3B8" font-family="monospace" font-size="15">LONGITUDINAL CRACK FRAME</text>
+</svg>

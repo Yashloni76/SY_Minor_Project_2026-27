@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="skyT" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <linearGradient id="asphaltT" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <filter id="grainT">
+      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.14"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1280" height="150" fill="url(#skyT)"/>
+  <polygon points="0,150 220,150 0,340" fill="#64748B"/>
+  <polygon points="1060,150 1280,150 1280,340" fill="#64748B"/>
+  <polygon points="220,150 1060,150 1280,340 1280,720 0,720 0,340" fill="url(#asphaltT)"/>
+  <rect y="150" width="1280" height="570" filter="url(#grainT)"/>
+  <line x1="255" y1="150" x2="20" y2="720" stroke="#E2E8F0" stroke-width="6" opacity="0.58"/>
+  <line x1="1025" y1="150" x2="1260" y2="720" stroke="#E2E8F0" stroke-width="6" opacity="0.58"/>
+  <!-- Transverse across-lane thermal crack -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M185,422 L298,412 L412,434 L540,418 L668,438 L792,420 L924,436 L1065,424" stroke="#090D16" stroke-width="7"/>
+    <path d="M185,426 L298,416 L412,438 L540,422 L668,442 L792,424 L924,440 L1065,428" stroke="#64748B" stroke-width="2" opacity="0.5"/>
+    <path d="M412,434 L435,468 M668,438 L645,472 M792,420 L822,390" stroke="#0F172A" stroke-width="3.5"/>
+  </g>
+  <rect x="0" y="0" width="1280" height="40" fill="#020617" opacity="0.72"/>
+  <text x="20" y="25" fill="#E2E8F0" font-family="monospace" font-size="16" font-weight="600">ROADSENSE EDGE CAM-02 · 1080p · FORWARD LANE</text>
+  <text x="1260" y="25" text-anchor="end" fill="#94A3B8" font-family="monospace" font-size="15">TRANSVERSE CRACK FRAME</text>
+</svg>

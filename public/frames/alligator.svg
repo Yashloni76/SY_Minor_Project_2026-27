@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="skyA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <linearGradient id="asphaltA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4B5563"/>
+      <stop offset="50%" stop-color="#374151"/>
+      <stop offset="100%" stop-color="#1F2937"/>
+    </linearGradient>
+    <filter id="grainA">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.14"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1280" height="150" fill="url(#skyA)"/>
+  <polygon points="0,150 210,150 0,340" fill="#64748B"/>
+  <polygon points="1070,150 1280,150 1280,340" fill="#64748B"/>
+  <polygon points="210,150 1070,150 1280,340 1280,720 0,720 0,340" fill="url(#asphaltA)"/>
+  <rect y="150" width="1280" height="570" filter="url(#grainA)"/>
+  <line x1="250" y1="150" x2="24" y2="720" stroke="#E2E8F0" stroke-width="6" opacity="0.55"/>
+  <line x1="1030" y1="150" x2="1256" y2="720" stroke="#E2E8F0" stroke-width="6" opacity="0.55"/>
+  <!-- Interlocking Alligator Fatigue Crack Network -->
+  <g stroke="#090D16" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M260,360 L355,342 L440,375 L535,348 L642,370 L745,350 L820,382" stroke-width="5"/>
+    <path d="M245,430 L340,405 L430,445 L548,415 L655,450 L768,422 L845,456" stroke-width="5.5"/>
+    <path d="M275,510 L372,482 L470,518 L575,490 L688,522 L795,495" stroke-width="6"/>
+    <path d="M355,342 L340,405 L372,482 L348,565" stroke-width="4.5"/>
+    <path d="M440,375 L430,445 L470,518 L452,585" stroke-width="5"/>
+    <path d="M535,348 L548,415 L575,490 L592,575" stroke-width="5"/>
+    <path d="M642,370 L655,450 L688,522 L670,590" stroke-width="4.5"/>
+    <path d="M745,350 L768,422 L795,495 L815,565" stroke-width="4.5"/>
+    <!-- Secondary polygonal cross-links -->
+    <path d="M355,342 L430,445 M535,348 L430,445 M548,415 L688,522 M642,370 L548,415 M372,482 L430,445 M655,450 L795,495" stroke-width="3.5" opacity="0.9"/>
+  </g>
+  <rect x="0" y="0" width="1280" height="40" fill="#020617" opacity="0.72"/>
+  <text x="20" y="25" fill="#E2E8F0" font-family="monospace" font-size="16" font-weight="600">ROADSENSE EDGE CAM-02 · 1080p · FORWARD LANE</text>
+  <text x="1260" y="25" text-anchor="end" fill="#94A3B8" font-family="monospace" font-size="15">ALLIGATOR FATIGUE FRAME</text>
+</svg>

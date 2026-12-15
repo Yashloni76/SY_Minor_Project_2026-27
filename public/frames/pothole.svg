@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <linearGradient id="asphalt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="45%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <radialGradient id="crater" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#0B0F19"/>
+      <stop offset="65%" stop-color="#1E2532"/>
+      <stop offset="88%" stop-color="#3E4654"/>
+      <stop offset="100%" stop-color="#4B5563" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.14"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+  <!-- Horizon & Trees -->
+  <rect width="1280" height="150" fill="url(#sky)"/>
+  <path d="M0,150 L0,112 Q120,76 260,110 T540,104 T860,96 T1160,108 L1280,100 L1280,150 Z" fill="#475569" opacity="0.55"/>
+  <!-- Curbs -->
+  <polygon points="0,150 220,150 0,340" fill="#64748B"/>
+  <polygon points="1060,150 1280,150 1280,340" fill="#64748B"/>
+  <!-- Road Asphalt -->
+  <polygon points="220,150 1060,150 1280,340 1280,720 0,720 0,340" fill="url(#asphalt)"/>
+  <rect y="150" width="1280" height="570" filter="url(#grain)"/>
+  <!-- Shoulder & Dashed Center Lane Markings -->
+  <line x1="255" y1="150" x2="18" y2="720" stroke="#E2E8F0" stroke-width="6" opacity="0.6"/>
+  <line x1="1025" y1="150" x2="1262" y2="720" stroke="#E2E8F0" stroke-width="6" opacity="0.6"/>
+  <polygon points="635,175 645,175 648,245 632,245" fill="#FACC15" opacity="0.78"/>
+  <polygon points="631,295 649,295 654,405 626,405" fill="#FACC15" opacity="0.82"/>
+  <polygon points="623,485 657,485 664,655 616,655" fill="#FACC15" opacity="0.85"/>
+  <!-- Eroded Pothole Crater (aligned around x:0.25-0.60, y:0.40-0.70) -->
+  <g transform="translate(520,425)">
+    <ellipse cx="0" cy="0" rx="195" ry="96" fill="url(#crater)"/>
+    <path d="M-155,-14 C-128,-66 -42,-78 38,-68 C118,-58 168,-24 162,18 C154,62 72,82 -24,78 C-112,74 -176,36 -155,-14 Z" fill="#111827" stroke="#64748B" stroke-width="5"/>
+    <path d="M-126,-4 C-98,-46 -26,-56 38,-48 C98,-40 132,-16 124,14 C116,46 56,58 -18,56 C-88,54 -144,28 -126,-4 Z" fill="#090D16"/>
+    <!-- Loose aggregate / gravel inside crater -->
+    <circle cx="-48" cy="12" r="9" fill="#475569"/>
+    <circle cx="-12" cy="24" r="12" fill="#334155"/>
+    <circle cx="34" cy="8" r="10" fill="#475569"/>
+    <circle cx="62" cy="26" r="7" fill="#64748B"/>
+    <circle cx="-72" cy="-6" r="7" fill="#334155"/>
+    <!-- Radiating edge spall cracks -->
+    <path d="M-152,4 L-202,22 M152,-12 L205,-28 M45,76 L72,115 M-64,-64 L-95,-98" stroke="#0F172A" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- Edge Dashcam HUD Bar -->
+  <rect x="0" y="0" width="1280" height="40" fill="#020617" opacity="0.72"/>
+  <text x="20" y="25" fill="#E2E8F0" font-family="monospace" font-size="16" font-weight="600">ROADSENSE EDGE CAM-01 · 1080p · FORWARD LANE</text>
+  <text x="1260" y="25" text-anchor="end" fill="#94A3B8" font-family="monospace" font-size="15">POTHOLE SURFACE FRAME</text>
+</svg>
